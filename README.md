@@ -1,1 +1,30 @@
-# nearandfar-event-data
+# Near & Far Events: event data
+
+Event files for [nearandfarevents.com](https://www.nearandfarevents.com). The site checks this repo
+every hour and imports every new `.csv` file under `events/`, **once**, as approved events. A file is
+remembered by its path, so never edit or rename a file after it is pushed: add a new file instead.
+
+This repo holds data only. The site reads it and never runs anything from it, so whoever can push
+here can add events but cannot change the site.
+
+## Adding events
+
+1. Put the file at `events/YYYY/MM/YYYY-MM-DD-ST[-label].csv`, e.g. `events/2026/11/2026-11-29-PA-west.csv`.
+2. Use this exact header:
+
+       name,location,date,time,price,contact,category,zipcode,event_website,description
+
+   - `date` YYYY-MM-DD, today or later. `time` like `7:00 PM` or `TBD`.
+   - `price` exactly `Free` when free, a price like `$10` when shown, otherwise `See website`.
+   - `contact` a public phone or email for the event, or `-`.
+   - `category` one of: sports, government, church, community, arts, fair, food, classes, kids, fitness, tv, online, other
+   - `zipcode` the venue's 5-digit ZIP. `event_website` the page the event came from (https://…).
+   - `description` one or two sentences in your own words (never copied text). It is shown as written.
+3. Check it: `npm install` once, then `node scripts/check.js events/2026/11/2026-11-29-PA-west.csv PA`
+   (also flags anything already posted in an earlier file).
+4. Commit and push to `main`. Events appear on the site within about an hour.
+
+`imported-before/` holds files that were imported before this repo existed. They are kept only so the
+checker can spot repeats; the site does not import them from here.
+
+Coverage, and what to work on next: https://www.nearandfarevents.com/admin/coverage (JSON: `/api/coverage`).
