@@ -28,3 +28,16 @@ here can add events but cannot change the site.
 checker can spot repeats; the site does not import them from here.
 
 Coverage, and what to work on next: https://www.nearandfarevents.com/admin/coverage (JSON: `/api/coverage`).
+
+## Help directory (Need help? on the map)
+
+Permanent places that help people go under `help/<kind>/`, one CSV per state or region, e.g.
+`help/shelter/2026-11-29-OH.csv`. kinds: `shelter`, `clinic`, `mental`, `essentials` (free food is built in).
+The site reloads these every hour; editing or adding a file updates the map.
+
+    name,address,zipcode,phone,website,kind
+
+- `address` street, city, state. `zipcode` 5 digits. A `phone` or a `website` is required.
+- `kind` a short label shown on the card, e.g. "Homeless shelter", "Warming center", "Free clinic",
+  "Community health center", "Crisis center", "Recovery meeting", "Utility help", "Clothing closet".
+- Check: `node scripts/check-help.js help/shelter/2026-11-29-OH.csv OH`
