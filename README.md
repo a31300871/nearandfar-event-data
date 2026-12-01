@@ -17,7 +17,8 @@ here can add events but cannot change the site.
    - `date` YYYY-MM-DD, today or later. `time` like `7:00 PM` or `TBD`.
    - `price` exactly `Free` when free, a price like `$10` when shown, otherwise `See website`.
    - `contact` a public phone or email for the event, or `-`.
-   - `category` one of: sports, government, church, community, arts, fair, food, classes, kids, fitness, tv, online, other
+   - `category` one of: sports, government, church, community, music, arts, fair, food, classes, kids, fitness, tv, online, other
+     (`music` is live music: concerts, bands, recitals, open mics. Theatre, film, museums and galleries are `arts`.)
    - `zipcode` the venue's 5-digit ZIP. `event_website` the page the event came from (https://…).
    - `description` one or two sentences in your own words (never copied text). It is shown as written.
 3. Check it: `npm install` once, then `node scripts/check.js events/2026/11/2026-11-29-PA-west.csv PA`
