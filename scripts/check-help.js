@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const zipcodes = require('zipcodes');
 const { parseCSV } = require('./csv.js');
+const { sourceProblem } = require('./sources.js');
 const HEAD = ['name', 'address', 'zipcode', 'phone', 'website', 'kind'];
 const [file, want] = process.argv.slice(2);
 if (!file) { console.error('usage: check-help.js <file.csv> [STATE]'); process.exit(2); }
@@ -23,8 +24,7 @@ parseCSV(text).forEach((r, i) => {
   const z = zipcodes.lookup(r.zipcode || '');
   if (!z) probs.push(n + ': unknown ZIP ' + r.zipcode);
   else if (want && z.state !== want.toUpperCase()) probs.push(n + ': ZIP ' + r.zipcode + ' is in ' + z.state + ', not ' + want);
-  if (!r.phone && !r.website) probs.push(n + ': needs a phone or a website');
-  if (r.website && !/^https?:\/\//.test(r.website)) probs.push(n + ': website must start with http');
+  { const sp = sourceProblem(r.website); if (sp) probs.push(n + ': website ' + sp); }
   if (!r.kind || r.kind.length > 40) probs.push(n + ': kind is a short label (40 characters max)');
   const k = (r.name + '|' + r.zipcode).toLowerCase();
   if (seen.has(k)) probs.push(n + ': duplicate row'); else if (prior.has(k)) probs.push(n + ': already listed in another file'); seen.add(k);

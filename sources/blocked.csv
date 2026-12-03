@@ -1,0 +1,38 @@
+domain,reason,checked,terms_url
+jambase.com,Terms forbid robots/scrapers and republishing; data sold by licensed API,2026-12-03,
+songkick.com,Event aggregator; terms not found; treated as not allowed,2026-12-03,
+tickpick.com,Terms forbid bots and compiling databases; personal-use license only,2026-12-03,
+eventticketscenter.com,Ticket reseller; terms not confirmed,2026-12-03,
+concerts50.com,Concert aggregator; terms not confirmed,2026-12-03,
+concertfix.com,Concert aggregator; refused requests; terms not confirmed,2026-12-03,
+discotech.me,Ticket app; terms not confirmed,2026-12-03,
+clevelandartsevents.com,Event aggregator; terms not confirmed,2026-12-03,
+allevents.in,Event aggregator; terms not confirmed,2026-12-03,
+eventbrite.*,Terms forbid automated collection (all country sites),2026-12-03,
+ticketmaster.com,Ticket seller; treated as not allowed,2026-12-03,
+livenation.com,Ticket seller; treated as not allowed,2026-12-03,
+bandsintown.com,Event aggregator; treated as not allowed,2026-12-03,
+seatgeek.com,Ticket seller; treated as not allowed,2026-12-03,
+vividseats.com,Ticket reseller; treated as not allowed,2026-12-03,
+stubhub.com,Ticket reseller; treated as not allowed,2026-12-03,
+axs.com,Ticket seller; treated as not allowed,2026-12-03,
+yahoo.com,Terms forbid collecting data by automated means,2026-12-03,https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html
+nhl.com,Terms forbid spidering/scraping/harvesting,2026-12-03,https://www.nhl.com/info/terms-of-service
+nba.com,Terms page could not be read; treated as not allowed,2026-12-03,https://www.nba.com/terms
+maxpreps.com,CBS Interactive terms forbid scraping and data mining,2026-12-03,
+wa211.org,Terms forbid extracting/copying/republishing the database,2026-12-03,https://wa211.org/policies/
+211la.org,Terms forbid extracting/copying/republishing; personal non-commercial use only,2026-12-03,https://211la.org/website-terms-use
+ne211.org,211 resource database; treated like other 211s,2026-12-03,
+vermont211.org,211 resource database; treated like other 211s,2026-12-03,
+211utah.org,211 resource database; treated like other 211s,2026-12-03,
+helplinecenter.org,211 resource database; treated like other 211s,2026-12-03,
+211virginia.org,211 resource database; treated like other 211s,2026-12-03,
+plentiful.org,Directory; off until written permission,2026-12-03,
+foodhelpline.org,Directory; off until written permission,2026-12-03,
+freshtrak.com,Directory; off until written permission,2026-12-03,
+shelterlistings.org,Directory; off until written permission,2026-12-03,
+homelessshelterdirectory.org,Directory; off until written permission,2026-12-03,
+foodbankonline.org,Directory; off until written permission,2026-12-03,
+foodpantries.org,Directory; off until written permission,2026-12-03,
+kentstage.org,Terms not confirmed,2026-12-03,
+promowestlive.com,AEG terms not confirmed,2026-12-03,

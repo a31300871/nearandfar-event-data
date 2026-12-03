@@ -7,6 +7,11 @@ remembered by its path, so never edit or rename a file after it is pushed: add a
 This repo holds data only. The site reads it and never runs anything from it, so whoever can push
 here can add events but cannot change the site.
 
+## Sources
+
+Only use sites listed in `sources/allowed.csv`. The rules for vetting a new site, the blocked list and
+the removal-request log are in `sources/`.
+
 ## Adding events
 
 1. Put the file at `events/YYYY/MM/YYYY-MM-DD-ST[-label].csv`, e.g. `events/2026/11/2026-11-29-PA-west.csv`.
@@ -19,7 +24,8 @@ here can add events but cannot change the site.
    - `contact` a public phone or email for the event, or `-`.
    - `category` one of: sports, government, church, community, music, arts, fair, food, classes, kids, fitness, tv, online, other
      (`music` is live music: concerts, bands, recitals, open mics. Theatre, film, museums and galleries are `arts`.)
-   - `zipcode` the venue's 5-digit ZIP. `event_website` the page the event came from (https://…).
+   - `zipcode` the venue's 5-digit ZIP. `event_website` the page the event came from (https://…). Required, and
+     the site must be in `sources/allowed.csv`. **Read `sources/README.md` before using any new site.**
    - `description` one or two sentences in your own words (never copied text). It is shown as written.
 3. Check it: `npm install` once, then `node scripts/check.js events/2026/11/2026-11-29-PA-west.csv PA`
    (also flags anything already posted in an earlier file).
@@ -38,7 +44,8 @@ The site reloads these every hour; editing or adding a file updates the map.
 
     name,address,zipcode,phone,website,kind
 
-- `address` street, city, state. `zipcode` 5 digits. A `phone` or a `website` is required.
+- `address` street, city, state. `zipcode` 5 digits. `website` (the page the place came from) is required and
+  must be in `sources/allowed.csv`. `phone` is optional.
 - `kind` a short label shown on the card, e.g. "Homeless shelter", "Warming center", "Free clinic",
   "Community health center", "Crisis center", "Recovery meeting", "Utility help", "Clothing closet".
 - Check: `node scripts/check-help.js help/shelter/2026-11-29-OH.csv OH`

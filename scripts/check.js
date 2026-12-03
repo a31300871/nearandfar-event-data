@@ -4,6 +4,7 @@
 const fs = require('fs');
 const zipcodes = require('zipcodes');
 const { parseCSV } = require('./csv.js');
+const { sourceProblem } = require('./sources.js');
 const CATS = ['sports','government','church','community','music','arts','fair','food','classes','kids','fitness','tv','online','other'];
 const HEAD = ['name','location','date','time','price','contact','category','zipcode','event_website','description'];
 const [file, want] = process.argv.slice(2);
@@ -34,7 +35,7 @@ rows.forEach((r, i) => {
   if (!z) probs.push(n + ': unknown ZIP ' + r.zipcode);
   else if (want && z.state !== want.toUpperCase()) probs.push(n + ': ZIP ' + r.zipcode + ' is in ' + z.state + ', not ' + want);
   if (!CATS.includes((r.category || '').toLowerCase())) probs.push(n + ': category must be one of ' + CATS.join('/'));
-  if (r.event_website && !/^https?:\/\//.test(r.event_website)) probs.push(n + ': event_website must start with http');
+  const sp = sourceProblem(r.event_website); if (sp) probs.push(n + ': event_website ' + sp);
   const k = (r.name + '|' + r.date + '|' + r.location).toLowerCase();
   if (seen.has(k)) probs.push(n + ': duplicate row'); else if (prior.has(k)) probs.push(n + ': already posted in an earlier file'); seen.add(k);
 });
