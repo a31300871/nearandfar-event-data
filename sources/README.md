@@ -10,7 +10,8 @@ and removes anything from a blocked site.
 1. **Organizers' own sites are allowed** once checked: the venue, club, church, school, library, city, park,
    fair or business that runs the event. Check that the terms of use (if any) do not forbid copying, scraping or
    reuse, and that robots.txt does not disallow the pages used.
-2. **Government sites** (.gov, state/county/city sites) are allowed once checked the same way.
+2. **Government sites** (.gov, state/county/city sites) and **visitors bureaus and chambers of commerce**
+   (whose calendars exist to publicize local events) are allowed once checked the same way.
 3. **Everyone else needs written permission first**: event aggregators, ticket sellers and resellers, news
    sites, sports leagues, resource directories (211s, food and shelter finders) and social media. Save the
    permission email in the LLC's records and put its date in `finding`.
