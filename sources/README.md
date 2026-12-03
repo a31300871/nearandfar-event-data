@@ -19,6 +19,17 @@ and removes anything from a blocked site.
 5. Take only facts (name, date, time, place, price, contact, link). Write descriptions in your own words.
    Never copy text or images.
 
+## pending.csv
+
+Sites already used before the vetting rules whose site or terms could not be read from our servers
+(bot checks, timeouts). They are not allowed until someone checks them by hand and moves them to
+`allowed.csv` or `blocked.csv`.
+
+Rows marked `Claude bulk audit` were checked on 2026-12-03 by an automated pass: robots.txt was read, the
+terms page was found from the home page links where one exists, and its text was searched for clauses
+against scraping, automated collection, databases and non-commercial-only use. Every match was read and
+decided by hand. "No terms of use page found" means none was linked from the home page.
+
 ## Adding a site to allowed.csv
 
     domain,kind,checked,terms_url,robots,finding,checked_by
