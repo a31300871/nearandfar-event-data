@@ -24,9 +24,8 @@ https://summitmetroparks.org/events/?ical=1,https://summitmetroparks.org/events/
 https://kanepa.com/events/?ical=1,https://kanepa.com/events/,kanepa.com,16735,,,kanepa.com,2026-12-03
 https://heritagebankcenter.com/events.ics,https://heritagebankcenter.com/,Heritage Bank Center,45202,,,heritagebankcenter.com,2026-12-03
 https://saudervillage.org/events/?ical=1,https://saudervillage.org/events/,Sauder Village,43502,,,saudervillage.org,2026-12-03
-https://www.toledowalleye.com/schedule-all.ics,https://www.toledowalleye.com/,toledowalleye.com,43604,,,toledowalleye.com,2026-12-03
-https://www.phantomshockey.com/phantoms-calendar/feed.ics/,https://www.phantomshockey.com/,Lehigh Valley Phantoms Schedule,18101,,,phantomshockey.com,2026-12-03
-https://cycloneshockey.com/schedule/full.ics,https://cycloneshockey.com/,cycloneshockey.com,45202,,,cycloneshockey.com,2026-12-03
+https://www.toledowalleye.com/schedule-home.ics,https://www.toledowalleye.com/,Toledo Walleye home games,43604,,sports,toledowalleye.com,2026-12-03
+https://cycloneshockey.com/schedule/home.ics,https://cycloneshockey.com/,Cincinnati Cyclones home games,45202,,sports,cycloneshockey.com,2026-12-03
 https://kingartscomplex.com/events/?ical=1,https://kingartscomplex.com/events/,King Arts Complex,43203,,,kingartscomplex.com,2026-12-03
 https://thebankscincy.com/events/?ical=1,https://thebankscincy.com/events/,The Banks,45202,,,thebankscincy.com,2026-12-03
 https://pa-trolley.org/events/?ical=1,https://pa-trolley.org/events/,PA Trolley Museum,15301,,,pa-trolley.org,2026-12-03
@@ -396,3 +395,23 @@ https://www.pooler-ga.gov/evbldnfs/?ical=1,https://www.pooler-ga.gov/departments
 https://clarksville-mo.gov/?post_type=tribe_events&ical=1&eventDisplay=list,https://clarksville-mo.gov/events/,City of Clarksville,63336,,,clarksville-mo.gov,2026-12-03
 https://calendar.google.com/calendar/ical/cityofprinceton@iowatelecom.net/public/basic.ics,https://www.princetoniowa.us/calendar.html,princetoniowa.us,52768,,,princetoniowa.us,2026-12-03
 https://calendar.google.com/calendar/ical/1d53cac377dfbd4fb4dbbb413506a4c37d1e90ba20cdb9d548b3d9d7388e172b@group.calendar.google.com/public/basic.ics,https://oldhamcofc.org/events/,Chamber Calendar,79092,,,oldhamcofc.org,2026-12-03
+https://cycloneshockey.com/schedule/community.ics,https://cycloneshockey.com/,Cincinnati Cyclones community events,45202,,,cycloneshockey.com,2026-12-04
+https://komets.com/schedule-home.ics,https://komets.com/#schedule,Fort Wayne Komets home games,46805,,sports,komets.com,2026-12-04
+https://www.floridaeverblades.com/schedule-home.ics,https://www.floridaeverblades.com/#schedule,Florida Everblades home games,33928,,sports,floridaeverblades.com,2026-12-04
+https://atlantagladiators.com/schedule-home.ics,https://atlantagladiators.com/#schedule,Atlanta Gladiators home games,30097,,sports,atlantagladiators.com,2026-12-04
+https://kwings.com/schedule-home.ics,https://kwings.com/#schedule,Kalamazoo Wings home games,49009,,sports,kwings.com,2026-12-04
+https://indyfuelhockey.com/schedule-home.ics,https://indyfuelhockey.com/#schedule,Indy Fuel home games,46038,,sports,indyfuelhockey.com,2026-12-04
+https://nmgoatheads.com/schedule-home.ics,https://nmgoatheads.com/schedule,New Mexico Goatheads home games,87144,,sports,nmgoatheads.com,2026-12-04
+https://swamprabbits.com/schedule-home.ics,https://swamprabbits.com/#schedule,Greenville Swamp Rabbits home games,29601,,sports,swamprabbits.com,2026-12-04
+https://orlandosolarbearshockey.com/schedule-home.ics,https://orlandosolarbearshockey.com/#schedule,Orlando Solar Bears home games,32801,,sports,orlandosolarbearshockey.com,2026-12-04
+https://norfolkadmirals.com/schedule-home.ics,https://norfolkadmirals.com/#schedule,Norfolk Admirals home games,23510,,sports,norfolkadmirals.com,2026-12-04
+https://royalshockey.com/schedule-home.ics,https://royalshockey.com/#schedule,Reading Royals home games,19601,,sports,royalshockey.com,2026-12-04
+https://ghostpirateshockey.com/schedule-home.ics,https://ghostpirateshockey.com/#schedule,Savannah Ghost Pirates home games,31401,,sports,ghostpirateshockey.com,2026-12-04
+https://mainemariners.com/schedule-home.ics,https://mainemariners.com/,Maine Mariners home games,04101,,sports,mainemariners.com,2026-12-04
+https://allenamericans.com/schedule-home.ics,https://allenamericans.com/#schedule,Allen Americans home games,75013,,sports,allenamericans.com,2026-12-04
+https://knightmonstershockey.com/schedule-home.ics,https://knightmonstershockey.com/tickets?message=not_found,Tahoe Knight Monsters home games,89449,,sports,knightmonstershockey.com,2026-12-04
+https://wheelingnailers.com/schedule-home.ics,https://wheelingnailers.com/#schedule,Wheeling Nailers home games,26003,,sports,wheelingnailers.com,2026-12-04
+https://racefirebird.com/events/list/?shortcode=c5cb6fd5&ical=1,https://racefirebird.com/events/,Firebird Motorsports Park,85226,,sports,racefirebird.com,2026-12-04
+https://carolinamotorsportspark.com/events/month/?outlook-ical=1,https://carolinamotorsportspark.com/events/,Carolina Motorsports Park,29067,,sports,carolinamotorsportspark.com,2026-12-04
+https://eaglescanyon.com/?post_type=tribe_events&ical=1&eventDisplay=list,https://eaglescanyon.com/,Eagles Canyon Raceway,76234,,sports,eaglescanyon.com,2026-12-04
+https://rwnewyork.com/events/?ical=1,https://rwnewyork.com/events/,Resorts World New York events,11420,,,rwnewyork.com,2026-12-04
