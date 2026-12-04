@@ -21,6 +21,7 @@ parseCSV(text).forEach((r, i) => {
   const sp = sourceProblem('https://' + d + '/'); if (sp) probs.push(n + ': source_domain ' + sp);
   const h = host(r.url);
   if (!(h === d || h.endsWith('.' + d) || d.endsWith('.' + h) || h === 'calendar.google.com')) probs.push(n + ': feed address ' + h + ' is not on ' + d + ' (Google Calendar feeds are fine)');
+  if (/\/calendar\/\d+\.ics$|localist/i.test(r.url || '')) probs.push(n + ': Localist calendar feed: its terms forbid reuse');
   const pp = sourceProblem(r.page); if (pp) probs.push(n + ': page ' + pp);
   if (!zipcodes.lookup(r.zipcode || '')) probs.push(n + ': unknown ZIP ' + r.zipcode);
   if (!CATS.includes((r.category || '').toLowerCase())) probs.push(n + ': category must be blank or one of ' + CATS.slice(1).join('/'));
