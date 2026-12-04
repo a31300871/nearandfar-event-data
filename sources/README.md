@@ -2,7 +2,7 @@
 
 Every event and help listing must link to the page it came from (`event_website` / `website`), and that
 site must be listed in `allowed.csv`. `scripts/check.js` and `scripts/check-help.js` reject any row whose site
-is missing from `allowed.csv` or listed in `blocked.csv`. The website keeps its own copy of the blocked list
+is missing from `allowed.csv` or listed in `blocked.csv` or `review.csv`. The website keeps its own copy of the blocked list
 and removes anything from a blocked site.
 
 ## Rules
@@ -19,16 +19,33 @@ and removes anything from a blocked site.
 5. Take only facts (name, date, time, place, price, contact, link). Write descriptions in your own words.
    Never copy text or images.
 
-## pending.csv
+## Risk levels
 
-Sites already used before the vetting rules whose site or terms could not be read from our servers
-(bot checks, timeouts). They are not allowed until someone checks them by hand and moves them to
-`allowed.csv` or `blocked.csv`.
+**Low: allowed (`allowed.csv`).** The organizer's own site, a government site, or a visitors bureau or chamber
+calendar, where robots.txt allows the event pages and no policy restricts reuse. "No policy" means none was
+found on the home page, the event page, the sitemap or the usual addresses (/terms, /terms-of-use, /legal and
+similar). A policy that exists but says nothing about scraping, automated collection or commercial use is low.
 
-Rows marked `Claude bulk audit` were checked on 2026-12-03 by an automated pass: robots.txt was read, the
-terms page was found from the home page links where one exists, and its text was searched for clauses
-against scraping, automated collection, databases and non-commercial-only use. Every match was read and
-decided by hand. "No terms of use page found" means none was linked from the home page.
+**Medium: held for review (`review.csv`).** Not usable for new events until reviewed. Any of:
+- the site limits use to "personal, non-commercial" but is the organizer's own, a government or a tourism site
+  (they want their events seen, but the words still restrict us);
+- robots.txt blocks AI tools (ClaudeBot and similar), with no terms ban;
+- an event listing, news, ticketing or league site with no policy found (its business is the listings, so it
+  is more likely to object);
+- the site or its policies could not be read from our servers.
+
+**High: blocked (`blocked.csv`).** Any of:
+- the terms ban scraping, robots, spiders, data mining, automated collection or building a database from the site;
+- the terms limit use to personal, non-commercial and the site is a listing, news, ticketing or league site;
+- robots.txt asks all crawlers to stay off the event pages;
+- the site sells or licenses event data or tickets;
+- the owner has asked us to stop.
+
+`held` rows in blocked.csv are sites kept off until their owners give written permission (the food and shelter
+directories and the 211s), whatever their level.
+
+Rows marked `Claude bulk audit` were checked on 2026-12-03 by an automated pass over robots.txt, the home page,
+an event page, the sitemap and the usual policy addresses; every clause it matched was read and decided by hand.
 
 ## Adding a site to allowed.csv
 

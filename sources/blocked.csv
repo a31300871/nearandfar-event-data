@@ -1,314 +1,134 @@
-domain,reason,checked,terms_url
-jambase.com,Terms forbid robots/scrapers and republishing; data sold by licensed API,2026-12-03,
-songkick.com,Event aggregator; terms not found; treated as not allowed,2026-12-03,
-tickpick.com,Terms forbid bots and compiling databases; personal-use license only,2026-12-03,
-eventticketscenter.com,Ticket reseller; terms not confirmed,2026-12-03,
-concerts50.com,Concert aggregator; terms not confirmed,2026-12-03,
-concertfix.com,Concert aggregator; refused requests; terms not confirmed,2026-12-03,
-discotech.me,Ticket app; terms not confirmed,2026-12-03,
-clevelandartsevents.com,Event aggregator; terms not confirmed,2026-12-03,
-allevents.in,Event aggregator; terms not confirmed,2026-12-03,
-eventbrite.*,Terms forbid automated collection (all country sites),2026-12-03,
-ticketmaster.com,Ticket seller; treated as not allowed,2026-12-03,
-livenation.com,Ticket seller; treated as not allowed,2026-12-03,
-bandsintown.com,Event aggregator; treated as not allowed,2026-12-03,
-seatgeek.com,Ticket seller; treated as not allowed,2026-12-03,
-vividseats.com,Ticket reseller; treated as not allowed,2026-12-03,
-stubhub.com,Ticket reseller; treated as not allowed,2026-12-03,
-axs.com,Ticket seller; treated as not allowed,2026-12-03,
-yahoo.com,Terms forbid collecting data by automated means,2026-12-03,https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html
-nhl.com,Terms forbid spidering/scraping/harvesting,2026-12-03,https://www.nhl.com/info/terms-of-service
-nba.com,Terms page could not be read; treated as not allowed,2026-12-03,https://www.nba.com/terms
-maxpreps.com,CBS Interactive terms forbid scraping and data mining,2026-12-03,
-wa211.org,Terms forbid extracting/copying/republishing the database,2026-12-03,https://wa211.org/policies/
-211la.org,Terms forbid extracting/copying/republishing; personal non-commercial use only,2026-12-03,https://211la.org/website-terms-use
-ne211.org,211 resource database; treated like other 211s,2026-12-03,
-vermont211.org,211 resource database; treated like other 211s,2026-12-03,
-211utah.org,211 resource database; treated like other 211s,2026-12-03,
-helplinecenter.org,211 resource database; treated like other 211s,2026-12-03,
-211virginia.org,211 resource database; treated like other 211s,2026-12-03,
-plentiful.org,Directory; off until written permission,2026-12-03,
-foodhelpline.org,Directory; off until written permission,2026-12-03,
-freshtrak.com,Directory; off until written permission,2026-12-03,
-shelterlistings.org,Directory; off until written permission,2026-12-03,
-homelessshelterdirectory.org,Directory; off until written permission,2026-12-03,
-foodbankonline.org,Directory; off until written permission,2026-12-03,
-foodpantries.org,Directory; off until written permission,2026-12-03,
-kentstage.org,Terms not confirmed,2026-12-03,
-promowestlive.com,AEG terms not confirmed,2026-12-03,
-baselocal.com,Event listing/aggregator site; needs written permission,2026-12-03,
-discovernepa.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-muskingumvalleysports.com,"Sports news/coverage site, not the organizer; needs written permission",2026-12-03,
-northeastohiofamilyfun.com,Event listing/aggregator site; needs written permission,2026-12-03,
-events.bgsu.edu,"Localist calendar terms forbid storing, copying, republishing or scraping",2026-12-03,
-choctawcasinos.com,"Terms forbid data mining, robots and similar extraction tools",2026-12-03,
-newlexsports.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-calendar.oberlin.edu,"Localist calendar terms forbid storing, copying, republishing or scraping",2026-12-03,
-nlpanthers.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-events.miamioh.edu,"Localist calendar terms forbid storing, copying, republishing or scraping",2026-12-03,
-daytonlocal.com,Event listing/aggregator site; needs written permission,2026-12-03,
-buckscountyparent.com,Event listing/aggregator site; needs written permission,2026-12-03,
-calendar.lancasterlibraries.org,robots.txt disallows the event pages,2026-12-03,
-thecraftmap.com,Event listing/aggregator site; needs written permission,2026-12-03,
-tourdecincinnati.com,Event listing/aggregator site; needs written permission,2026-12-03,
-altoonamirror.com,"News, TV or radio site; needs written permission",2026-12-03,
-eriereader.com,"News, TV or radio site; needs written permission",2026-12-03,
-berksconnect.com,Event listing/aggregator site; needs written permission,2026-12-03,
-lillstreet.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-runsignup.com,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-phillyvoice.com,"News, TV or radio site; needs written permission",2026-12-03,
-statecollege.com,Event listing/aggregator site; needs written permission,2026-12-03,
-destinationmansfield.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-clayartcenter.org,"Content for limited non-commercial, educational and personal use only",2026-12-03,
-ohiofestivals.net,Event listing/aggregator site; needs written permission,2026-12-03,
-new.patch.com,"News, TV or radio site; needs written permission",2026-12-03,
-events.tri-c.edu,"Localist calendar terms forbid storing, copying, republishing or scraping",2026-12-03,
-webbweekly.com,"News, TV or radio site; needs written permission",2026-12-03,
-northeasttimes.com,"News, TV or radio site; needs written permission",2026-12-03,
-visitindianacountypa.org,"Personal, non-commercial use only; no reproduction or republishing",2026-12-03,
-columbusonthecheap.com,Event listing/aggregator site; needs written permission,2026-12-03,
-greenwichhouse.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-wgal.com,"News, TV or radio site; needs written permission",2026-12-03,
-barnesvillenews.org,"News, TV or radio site; needs written permission",2026-12-03,
-findarace.com,Event listing/aggregator site; needs written permission,2026-12-03,
-goxavier.com,"Terms: contents intended for personal, noncommercial use (Sidearm athletics template)",2026-12-03,
-toledo.fillyourdays.com,Event listing/aggregator site; needs written permission,2026-12-03,
-hockinghills.com,"License limited to personal, non-commercial transitory viewing",2026-12-03,
-acdl.info,robots.txt disallows the event pages,2026-12-03,
-pauldingcountyoh.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-carltonlanding.com,"License limited to personal, non-commercial transitory viewing",2026-12-03,
-florencepulse.com,Event listing/aggregator site; needs written permission,2026-12-03,
-lickingevents.com,Event listing/aggregator site; needs written permission,2026-12-03,
-toledomuseum.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-fairsandfestivals.net,Event listing/aggregator site; needs written permission,2026-12-03,
-somersetartistsco-op.com,"License limited to personal, non-commercial transitory viewing",2026-12-03,
-events.yorklibraries.org,robots.txt disallows the event pages,2026-12-03,
-metromonthly.net,Event listing/aggregator site; needs written permission,2026-12-03,
-catholictimescolumbus.org,"News, TV or radio site; needs written permission",2026-12-03,
-thepittsburghwire.com,"News, TV or radio site; needs written permission",2026-12-03,
-penland.org,"Terms forbid spidering, crawling or scraping",2026-12-03,
-kidfriendlychesco.com,Event listing/aggregator site; needs written permission,2026-12-03,
-ohparent.com,Event listing/aggregator site; needs written permission,2026-12-03,
-edgertonlibrary.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-visitfairfieldcounty.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-espn.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-myohiofun.com,Event listing/aggregator site; needs written permission,2026-12-03,
-libraryvisit.org,BiblioCommons terms: personal non-commercial use; no automated harvesting,2026-12-03,
-seattlepotterysupply.com,"Terms forbid spidering, crawling or scraping",2026-12-03,
-columbusmom.com,Event listing/aggregator site; needs written permission,2026-12-03,
-geaugamapleleaf.com,"News, TV or radio site; needs written permission",2026-12-03,
-festivalnet.com,Event listing/aggregator site; needs written permission,2026-12-03,
-visitashtabulacounty.com,"Personal, non-commercial use only",2026-12-03,
-greenelibrary.info,BiblioCommons terms: personal non-commercial use; no automated harvesting,2026-12-03,
-lebtown.com,"News, TV or radio site; needs written permission",2026-12-03,
-durantchamber.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-theaccentonline.org,"News, TV or radio site; needs written permission",2026-12-03,
-springfieldnewssun.com,"News, TV or radio site; needs written permission",2026-12-03,
-africa.espn.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-lakecountyfair.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-weeklyvillager.com,"News, TV or radio site; needs written permission",2026-12-03,
-visiterie.com,"Personal, non-commercial use only",2026-12-03,
-daytondailynews.com,"News, TV or radio site; needs written permission",2026-12-03,
-woub.org,"News, TV or radio site; needs written permission",2026-12-03,
-post-gazette.com,"News, TV or radio site; needs written permission",2026-12-03,
-vendorsmap.com,Event listing/aggregator site; needs written permission,2026-12-03,
-adamslibrary.org,robots.txt disallows the event pages,2026-12-03,
-bengals.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-muskingumcountyfair.com,robots.txt disallows the event pages,2026-12-03,
-clevelandmagazine.com,"News, TV or radio site; needs written permission",2026-12-03,
-marysvillelib.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-happeningnext.com,Event listing/aggregator site; needs written permission,2026-12-03,
-hartvillemarketplace.com,robots.txt disallows the event pages,2026-12-03,
-wclibraries.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-momonthegoinholytoledo.com,Event listing/aggregator site; needs written permission,2026-12-03,
-ycpspartans.com,"Terms: contents intended for personal, noncommercial use (Sidearm athletics template)",2026-12-03,
-thereportingproject.org,"News, TV or radio site; needs written permission",2026-12-03,
-collegefootballplayoff.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-clayakar.com,"Terms forbid spidering, crawling or scraping",2026-12-03,
-patch.com,"News, TV or radio site; needs written permission",2026-12-03,
-pittsburgh.tablemagazine.com,"News, TV or radio site; needs written permission",2026-12-03,
-nfhsnetwork.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-assets.simpleviewinc.com,robots.txt disallows the event pages,2026-12-03,
-whio.com,"News, TV or radio site; needs written permission",2026-12-03,
-beavercountyevents.com,Event listing/aggregator site; needs written permission,2026-12-03,
-rivernews.org,"News, TV or radio site; needs written permission",2026-12-03,
-huntingtoncentertoledo.com,Forbids spiders and robots to harvest information; personal non-commercial use,2026-12-03,
-businessjournaldaily.com,"News, TV or radio site; needs written permission",2026-12-03,
-radio.wpsu.org,"News, TV or radio site; needs written permission",2026-12-03,
-preblecountyohio.gov,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-stuartsoperahouse.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-daytonflyers.com,"Terms: contents intended for personal, noncommercial use (Sidearm athletics template)",2026-12-03,
-knoxlibrary.org,robots.txt disallows the event pages,2026-12-03,
-spectrumnews1.com,"News, TV or radio site; needs written permission",2026-12-03,
-downtowncolumbus.com,Forbids data mining and robots; personal non-commercial use,2026-12-03,
-eventeny.com,Event listing/aggregator site; needs written permission,2026-12-03,
-worthington.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-gahanna.gov,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-365cincinnati.com,Event listing/aggregator site; needs written permission,2026-12-03,
-clevelandbrowns.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-explorelc.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-downtownbellefontaine.com,Forbids scraping without permission,2026-12-03,
-manayunk.com,Forbids scraping,2026-12-03,
-mainstreetpiqua.networkforgood.com,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-lancasterpa.com,"Forbids robots, spiders and screen scraping",2026-12-03,
-findtherun.com,Event listing/aggregator site; needs written permission,2026-12-03,
-donorbox.org,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-broadwayworld.com,Event listing/aggregator site; needs written permission,2026-12-03,
-bergathletics.com,"Terms: contents intended for personal, noncommercial use (Sidearm athletics template)",2026-12-03,
-fcfreepresspa.com,"News, TV or radio site; needs written permission",2026-12-03,
-hellowestchesterpa.com,Event listing/aggregator site; needs written permission,2026-12-03,
-chocolateworld.com,No commercial use; personal non-commercial download only,2026-12-03,
-azcardinals.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-vikings.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-patriots.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-marysvilleohio.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-columbuslibrary.org,Forbids data scraping,2026-12-03,
-auwolves.com,"Terms: contents intended for personal, noncommercial use (Sidearm athletics template)",2026-12-03,
-panthers.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-packers.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-fairfieldcountyparks.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-ohiohistory.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-sites.google.com,Shared hosting domain; individual sites cannot be vetted by domain,2026-12-03,
-therams.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-rentickets.org,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-y102reading.iheart.com,"News, TV or radio site; needs written permission",2026-12-03,
-vista.today,"News, TV or radio site; needs written permission",2026-12-03,
-cincynature.ticketapp.org,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-prnewswire.com,"News, TV or radio site; needs written permission",2026-12-03,
-thebeacon.net,"News, TV or radio site; needs written permission",2026-12-03,
-bucknell.edu,"Personal, non-commercial use only",2026-12-03,
-wqln.org,"News, TV or radio site; needs written permission",2026-12-03,
-fantasydata.com,Event listing/aggregator site; needs written permission,2026-12-03,
-ssubears.com,"Terms: contents intended for personal, noncommercial use (Sidearm athletics template)",2026-12-03,
-westhillsgazette.com,"News, TV or radio site; needs written permission",2026-12-03,
-russianmachineneverbreaks.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-sportsbrackets.net,Event listing/aggregator site; needs written permission,2026-12-03,
-running.life,Event listing/aggregator site; needs written permission,2026-12-03,
-atlantafalcons.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-giants.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-buccaneers.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-denverbroncos.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-steelers.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-nbc4i.com,"News, TV or radio site; needs written permission",2026-12-03,
-chicagobears.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-tennesseetitans.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-neworleanssaints.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-yourohionews.com,"News, TV or radio site; needs written permission",2026-12-03,
-justcalljennie.com,Event listing/aggregator site; needs written permission,2026-12-03,
-seahawks.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-oursportscentral.com,Event listing/aggregator site; needs written permission,2026-12-03,
-abc6onyourside.com,"News, TV or radio site; needs written permission",2026-12-03,
-miamidolphins.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-newyorkjets.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-philadelphiaeagles.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-commanders.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-baltimoreravens.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-raiders.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-chiefs.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-stranahantheater.com,Forbids spiders and robots to harvest information; personal non-commercial use,2026-12-03,
-allencountyfair.com,robots.txt disallows the event pages,2026-12-03,
-ducksunlimited.myeventscenter.com,"Forbids data mining, screen-scraping and creating a database from the site",2026-12-03,
-nelsonvillefest.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-ohiopawpawfest.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-mtlebanon.librarycalendar.com,robots.txt disallows the event pages,2026-12-03,
-columbusfoodadventures.com,Event listing/aggregator site; needs written permission,2026-12-03,
-thevoiceofblackcincinnati.com,"News, TV or radio site; needs written permission",2026-12-03,
-ohiocraftevents.com,Event listing/aggregator site; needs written permission,2026-12-03,
-givesignup.org,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-battlefields.org,"Forbids data mining, robots and web scraping",2026-12-03,
-local12.com,"News, TV or radio site; needs written permission",2026-12-03,
-countylinesmagazine.com,"News, TV or radio site; needs written permission",2026-12-03,
-butlereagle.com,"News, TV or radio site; needs written permission",2026-12-03,
-reynoldsburg.gov,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-marketspread.com,Event listing/aggregator site; needs written permission,2026-12-03,
-mainlineparent.com,Event listing/aggregator site; needs written permission,2026-12-03,
-drexeldragons.com,"Terms: contents intended for personal, noncommercial use (Sidearm athletics template)",2026-12-03,
-hockey-reference.com,Event listing/aggregator site; needs written permission,2026-12-03,
-humanitix.com,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-kidsburgh.org,Event listing/aggregator site; needs written permission,2026-12-03,
-feverup.com,Event listing/aggregator site; needs written permission,2026-12-03,
-catholicphilly.com,"News, TV or radio site; needs written permission",2026-12-03,
-runscore.runsignup.com,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-visitgenevaonthelake.com,"Personal, non-commercial use only",2026-12-03,
-farmerspal.com,Event listing/aggregator site; needs written permission,2026-12-03,
-visitlancasterpa.com,Forbids scraping or systematic extraction,2026-12-03,
-simon.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-lockhavenpa.gov,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-wjtl.com,"News, TV or radio site; needs written permission",2026-12-03,
-blog.getboat.com,Event listing/aggregator site; needs written permission,2026-12-03,
-attheworks.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-fox29.com,"News, TV or radio site; needs written permission",2026-12-03,
-westhanover.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-skooknews.com,"News, TV or radio site; needs written permission",2026-12-03,
-detroitlions.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-49ers.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-jaguars.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-chargers.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-buffalobills.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-butlerart.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-houstontexans.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-dallascowboys.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-colts.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-ohiomagazine.com,"News, TV or radio site; needs written permission",2026-12-03,
-tradeshowz.com,Event listing/aggregator site; needs written permission,2026-12-03,
-cuyahogalibrary.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-npohio.com,"News, TV or radio site; needs written permission",2026-12-03,
-onthestage.tickets,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-zapplication.org,Event listing/aggregator site; needs written permission,2026-12-03,
-lresc.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-ceramicsexpousa.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-americanarenas.com,Ticket reseller; needs written permission,2026-12-03,
-events.grindkit.app,Event listing/aggregator site; needs written permission,2026-12-03,
-bgindependentmedia.org,"News, TV or radio site; needs written permission",2026-12-03,
-events.wclibraries.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-wpxi.com,"News, TV or radio site; needs written permission",2026-12-03,
-townplanner.com,Event listing/aggregator site; needs written permission,2026-12-03,
-big12sports.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-wayneart.org,robots.txt disallows the event pages,2026-12-03,
-crescent-news.com,"News, TV or radio site; needs written permission",2026-12-03,
-granvillechamber.chambermaster.com,robots.txt disallows the event pages,2026-12-03,
-beavercountian.com,"News, TV or radio site; needs written permission",2026-12-03,
-secsports.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-tickettailor.com,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-theacc.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-bigten.org,"Sports league, team or sports media site; needs written permission",2026-12-03,
-visitphilly.com,"Forbids robots, spiders and scraping",2026-12-03,
-mychesco.com,Event listing/aggregator site; needs written permission,2026-12-03,
-bettoredge.com,Event listing/aggregator site; needs written permission,2026-12-03,
-donate.phhealthcare.org,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-groveport.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-miamiredhawks.com,"Terms: contents intended for personal, noncommercial use (Sidearm athletics template)",2026-12-03,
-burbio.com,Event listing/aggregator site; needs written permission,2026-12-03,
-lancasterohio.gov,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-co.lucas.oh.us,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-springfieldtwp.org,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-ufc.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-hometownstations.com,"News, TV or radio site; needs written permission",2026-12-03,
-ticketsignup.io,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-events.dcnr.pa.gov,"Localist calendar terms forbid storing, copying, republishing or scraping",2026-12-03,
-columbuseventsguide.com,Event listing/aggregator site; needs written permission,2026-12-03,
-zeffy.com,"Ticketing, registration or donation platform; needs written permission",2026-12-03,
-bellefontearts.org,Forbids scraping and crawling; personal non-commercial use,2026-12-03,
-fostoriaohio.gov,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-active.com,Event listing/aggregator site; needs written permission,2026-12-03,
-globenewswire.com,"News, TV or radio site; needs written permission",2026-12-03,
-milb.com,"Sports league, team or sports media site; needs written permission",2026-12-03,
-painesville.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-bellevuearts.net,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-shakerheightsoh.gov,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-stcharlesprep.org,"Terms forbid spidering, crawling or scraping",2026-12-03,
-mobilize.us,Event listing/aggregator site; needs written permission,2026-12-03,
-wetravel.com,Event listing/aggregator site; needs written permission,2026-12-03,
-ontreasure.com,Event listing/aggregator site; needs written permission,2026-12-03,
-vfw.org,"Forbids page-scrape, robots and spiders",2026-12-03,
-clocate.com,Event listing/aggregator site; needs written permission,2026-12-03,
-columbusmuseum.org,Forbids data mining and robots,2026-12-03,
-opportunities.wearecreativewest.org,Forbids access by automated means,2026-12-03,
-northeastohioparent.com,Event listing/aggregator site; needs written permission,2026-12-03,
-10tv.com,"News, TV or radio site; needs written permission",2026-12-03,
-fleamapket.com,Event listing/aggregator site; needs written permission,2026-12-03,
-ceramicartsnetwork.org,Event listing/aggregator site; needs written permission,2026-12-03,
-heattreattoday.com,"News, TV or radio site; needs written permission",2026-12-03,
-chesterhillproduceauction.com,robots.txt blocks AI agents (ClaudeBot/Claude-User) from the event pages,2026-12-03,
-experiencecolumbus.com,"License for personal, non-commercial use only",2026-12-03,
-moderncampground.com,News site; needs written permission,2026-12-03,
+domain,level,reason,checked,terms_url
+jambase.com,high,Terms forbid robots/scrapers and republishing; data sold by licensed API,2026-12-03,
+songkick.com,high,Event aggregator; terms not found; treated as not allowed,2026-12-03,
+tickpick.com,high,Terms forbid bots and compiling databases; personal-use license only,2026-12-03,
+eventticketscenter.com,high,Ticket reseller; terms not confirmed,2026-12-03,
+concerts50.com,high,Concert aggregator; terms not confirmed,2026-12-03,
+concertfix.com,high,Concert aggregator; refused requests; terms not confirmed,2026-12-03,
+discotech.me,high,Ticket app; terms not confirmed,2026-12-03,
+clevelandartsevents.com,high,Event aggregator; terms not confirmed,2026-12-03,
+allevents.in,high,Event aggregator; terms not confirmed,2026-12-03,
+eventbrite.*,high,Terms forbid automated collection (all country sites),2026-12-03,
+ticketmaster.com,high,Ticket seller; treated as not allowed,2026-12-03,
+livenation.com,high,Ticket seller; treated as not allowed,2026-12-03,
+bandsintown.com,high,Event aggregator; treated as not allowed,2026-12-03,
+seatgeek.com,high,Ticket seller; treated as not allowed,2026-12-03,
+vividseats.com,high,Ticket reseller; treated as not allowed,2026-12-03,
+stubhub.com,high,Ticket reseller; treated as not allowed,2026-12-03,
+axs.com,high,Ticket seller; treated as not allowed,2026-12-03,
+yahoo.com,high,Terms forbid collecting data by automated means,2026-12-03,https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html
+nhl.com,high,Terms forbid spidering/scraping/harvesting,2026-12-03,https://www.nhl.com/info/terms-of-service
+nba.com,high,Terms page could not be read; treated as not allowed,2026-12-03,https://www.nba.com/terms
+maxpreps.com,high,CBS Interactive terms forbid scraping and data mining,2026-12-03,
+wa211.org,high,Terms forbid extracting/copying/republishing the database,2026-12-03,https://wa211.org/policies/
+211la.org,high,Terms forbid extracting/copying/republishing; personal non-commercial use only,2026-12-03,https://211la.org/website-terms-use
+ne211.org,high,211 resource database; treated like other 211s,2026-12-03,
+vermont211.org,high,211 resource database; treated like other 211s,2026-12-03,
+211utah.org,high,211 resource database; treated like other 211s,2026-12-03,
+helplinecenter.org,high,211 resource database; treated like other 211s,2026-12-03,
+211virginia.org,high,211 resource database; treated like other 211s,2026-12-03,
+plentiful.org,held,Directory; off until written permission,2026-12-03,
+foodhelpline.org,held,Directory; off until written permission,2026-12-03,
+freshtrak.com,held,Directory; off until written permission,2026-12-03,
+shelterlistings.org,held,Directory; off until written permission,2026-12-03,
+homelessshelterdirectory.org,held,Directory; off until written permission,2026-12-03,
+foodbankonline.org,held,Directory; off until written permission,2026-12-03,
+foodpantries.org,held,Directory; off until written permission,2026-12-03,
+promowestlive.com,high,"AEG terms ban robots, spiders and automated access; personal non-commercial use only",2026-12-03,
+baselocal.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://baselocal.com/terms/
+events.bgsu.edu,high,"Localist calendar terms forbid storing, copying, republishing or scraping",2026-12-03,https://events.bgsu.edu/terms
+choctawcasinos.com,high,"Terms forbid data mining, robots and similar extraction tools",2026-12-03,https://www.choctawcasinos.com/terms
+calendar.oberlin.edu,high,"Localist calendar terms forbid storing, copying, republishing or scraping",2026-12-03,https://calendar.oberlin.edu/terms
+events.miamioh.edu,high,"Localist calendar terms forbid storing, copying, republishing or scraping",2026-12-03,https://events.miamioh.edu/terms
+calendar.lancasterlibraries.org,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,
+altoonamirror.com,high,"News, TV or radio site; terms ban scraping or automated collection",2026-12-03,https://www.altoonamirror.com/terms-of-service
+eriereader.com,high,"News, TV or radio site; terms ban scraping or automated collection",2026-12-03,https://www.eriereader.com/terms-of-use
+new.patch.com,high,"News, TV or radio site; terms ban scraping or automated collection",2026-12-03,https://new.patch.com/terms
+events.tri-c.edu,high,"Localist calendar terms forbid storing, copying, republishing or scraping",2026-12-03,https://events.tri-c.edu/terms
+wgal.com,high,"News, TV or radio site; terms ban scraping or automated collection",2026-12-03,https://www.wgal.com/article/htv-terms-of-use/63785703
+barnesvillenews.org,high,"News, TV or radio site; terms ban scraping or automated collection",2026-12-03,https://barnesvillenews.org/policies/
+toledo.fillyourdays.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://toledo.fillyourdays.com/terms
+acdl.info,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,
+florencepulse.com,high,"Event listing/aggregator site; terms limit use to personal, non-commercial",2026-12-03,https://www.florencepulse.com/tos
+fairsandfestivals.net,high,"Event listing/aggregator site; terms limit use to personal, non-commercial",2026-12-03,https://www.fairsandfestivals.net/ffn/terms_of_use
+events.yorklibraries.org,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,
+penland.org,high,"Terms forbid spidering, crawling or scraping",2026-12-03,https://penland.org/terms
+espn.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://disneytermsofuse.com/english/
+libraryvisit.org,high,BiblioCommons terms: personal non-commercial use; no automated harvesting,2026-12-03,http://plymc.bibliocommons.com/info/terms
+seattlepotterysupply.com,high,"Terms forbid spidering, crawling or scraping",2026-12-03,https://seattlepotterysupply.com/policies/terms-of-service
+columbusmom.com,high,"Event listing/aggregator site; terms limit use to personal, non-commercial",2026-12-03,https://columbusmom.com/terms-and-conditions/
+festivalnet.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://festivalnet.com/terms-of-service
+greenelibrary.info,high,BiblioCommons terms: personal non-commercial use; no automated harvesting,2026-12-03,https://greenelibrary.bibliocommons.com/info/terms
+lebtown.com,high,"News, TV or radio site; terms limit use to personal, non-commercial",2026-12-03,https://lebtown.com/terms-of-service
+springfieldnewssun.com,high,"News, TV or radio site; terms limit use to personal, non-commercial",2026-12-03,https://www.springfieldnewssun.com/site/terms.html
+africa.espn.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://disneytermsofuse.com/english/
+daytondailynews.com,high,"News, TV or radio site; terms limit use to personal, non-commercial",2026-12-03,https://www.daytondailynews.com/site/terms.html
+post-gazette.com,high,"News, TV or radio site; terms ban scraping or automated collection",2026-12-03,https://www.post-gazette.com/terms-service/
+vendorsmap.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://vendorsmap.com/terms
+adamslibrary.org,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,
+bengals.com,high,"Sports league, team or sports media site; terms ban scraping or automated collection",2026-12-03,https://www.bengals.com/team/legalnotice
+muskingumcountyfair.com,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,
+hartvillemarketplace.com,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,https://www.constantcontact.com/legal/about-constant-contact
+ashtabulacounty.us,high,"Policy found on a deeper check bans scraping, AI or automated collection",2026-12-03,https://www.ashtabulacounty.gov/1056/Terms-of-Use
+collegefootballplayoff.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://sidearmsports.com/sports/2022/12/7/terms-of-service
+clayakar.com,high,"Terms forbid spidering, crawling or scraping",2026-12-03,https://www.clayakar.com/policies/terms-of-service
+patch.com,high,"News, TV or radio site; terms ban scraping or automated collection",2026-12-03,https://patch.com/terms
+nfhsnetwork.com,high,"Sports league, team or sports media site; terms ban scraping or automated collection",2026-12-03,https://www.nfhsnetwork.com/termsofuse
+assets.simpleviewinc.com,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,https://cloudinary.com/tou
+huntingtoncentertoledo.com,high,Forbids spiders and robots to harvest information; personal non-commercial use,2026-12-03,https://legendsglobal.com/terms-of-use/
+knoxlibrary.org,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,
+spectrumnews1.com,high,"News, TV or radio site; terms ban scraping or automated collection",2026-12-03,https://spectrumnews1.com/ky/lexington/about/terms-of-use
+downtowncolumbus.com,high,Forbids data mining and robots; personal non-commercial use,2026-12-03,https://downtowncolumbus.com/terms-of-use
+clevelandbrowns.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.clevelandbrowns.com/about/terms-of-use
+downtownbellefontaine.com,high,Forbids scraping without permission,2026-12-03,https://downtownbellefontaine.com/terms-of-service
+manayunk.com,high,Forbids scraping,2026-12-03,https://manayunk.com/terms-of-service/
+lancasterpa.com,high,"Forbids robots, spiders and screen scraping",2026-12-03,https://lancasterpa.com/terms-of-use/
+donorbox.org,high,"Ticketing, registration or donation platform; terms ban scraping or automated collection",2026-12-03,https://donorbox.org/explore/terms
+patriots.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.patriots.com/termsofservice
+columbuslibrary.org,high,Forbids data scraping,2026-12-03,https://www.columbuslibrary.org/terms/
+packers.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.packers.com/terms-and-conditions
+therams.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.therams.com/terms-and-conditions
+prnewswire.com,high,"News, TV or radio site; terms limit use to personal, non-commercial",2026-12-03,https://www.prnewswire.com/terms-of-use/
+chicagobears.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.chicagobears.com/about/terms-conditions
+tennesseetitans.com,high,"Sports league, team or sports media site; terms ban scraping or automated collection",2026-12-03,https://www.tennesseetitans.com/about-us/terms-of-use
+yourohionews.com,high,"News, TV or radio site; terms ban scraping or automated collection",2026-12-03,https://www.yourohionews.com/terms-of-use
+seahawks.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.seahawks.com/about/terms-and-conditions/auctions/
+abc6onyourside.com,high,"News, TV or radio site; terms limit use to personal, non-commercial",2026-12-03,https://sbgi.net/terms-conditions/
+newyorkjets.com,high,"Sports league, team or sports media site; terms ban scraping or automated collection",2026-12-03,https://www.newyorkjets.com/faqs/terms-of-use
+commanders.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.commanders.com/about-us/terms-and-conditions
+chiefs.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.chiefs.com/terms-of-use
+stranahantheater.com,high,Forbids spiders and robots to harvest information; personal non-commercial use,2026-12-03,https://legendsglobal.com/terms-of-use/
+allencountyfair.com,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,https://allencountyfair.com/terms-of-service
+ducksunlimited.myeventscenter.com,high,"Forbids data mining, screen-scraping and creating a database from the site",2026-12-03,https://ducksunlimited.myeventscenter.com/terms-of-use
+mtlebanon.librarycalendar.com,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,
+battlefields.org,high,"Forbids data mining, robots and web scraping",2026-12-03,https://www.battlefields.org/about/accountability/terms-service
+local12.com,high,"News, TV or radio site; terms limit use to personal, non-commercial",2026-12-03,https://sbgi.net/terms-conditions/
+marketspread.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://marketspread.com/terms-of-service/
+hockey-reference.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://www.sports-reference.com/termsofuse.html
+farmerspal.com,high,"Event listing/aggregator site; terms limit use to personal, non-commercial",2026-12-03,https://www.farmerspal.com/terms/
+visitlancasterpa.com,high,Forbids scraping or systematic extraction,2026-12-03,https://www.visitlancasterpa.com/terms
+fox29.com,high,"News, TV or radio site; terms ban scraping or automated collection",2026-12-03,https://www.foxlocal.com/terms-of-use
+49ers.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.49ers.com/about-us/terms-and-conditions
+jaguars.com,high,"Sports league, team or sports media site; terms ban scraping or automated collection",2026-12-03,https://www.jaguars.com/appterms
+chargers.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.chargers.com/terms-and-conditions
+buffalobills.com,high,"Sports league, team or sports media site; terms limit use to personal, non-commercial",2026-12-03,https://www.buffalobills.com/about-us/terms-of-use
+colts.com,high,"Sports league, team or sports media site; terms ban scraping or automated collection",2026-12-03,https://www.colts.com/footer/terms-of-use
+wayneart.org,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,
+crescent-news.com,high,"News, TV or radio site; terms limit use to personal, non-commercial",2026-12-03,https://adamspg.com/terms/
+granvillechamber.chambermaster.com,high,robots.txt asks all crawlers to stay off the event pages,2026-12-03,
+visitphilly.com,high,"Forbids robots, spiders and scraping",2026-12-03,https://www.visitphilly.com/terms
+mychesco.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://www.mychesco.com/terms-of-service/
+bettoredge.com,high,"Event listing/aggregator site; terms limit use to personal, non-commercial",2026-12-03,https://www.bettoredge.com/terms-of-use
+burbio.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://www.burbio.com/terms
+hometownstations.com,high,"News, TV or radio site; terms limit use to personal, non-commercial",2026-12-03,https://www.hometownstations.com/terms-of-service/
+events.dcnr.pa.gov,high,"Localist calendar terms forbid storing, copying, republishing or scraping",2026-12-03,https://events.dcnr.pa.gov/terms
+bellefontearts.org,high,Forbids scraping and crawling; personal non-commercial use,2026-12-03,https://bellefontearts.org/terms-and-conditions
+active.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://www.activenetwork.com/information/terms-of-use
+stcharlesprep.org,high,"Terms forbid spidering, crawling or scraping",2026-12-03,https://www.stcharlesprep.org/terms-of-use
+wetravel.com,high,"Event listing/aggregator site; terms limit use to personal, non-commercial",2026-12-03,https://www.wetravel.com/terms
+ontreasure.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://www.ontreasure.com/terms
+vfw.org,high,"Forbids page-scrape, robots and spiders",2026-12-03,https://vfw.org/terms-of-use
+columbusmuseum.org,high,Forbids data mining and robots,2026-12-03,https://www.columbusmuseum.org/terms-of-use
+opportunities.wearecreativewest.org,high,Forbids access by automated means,2026-12-03,https://wearecreativewest.org/terms-conditions/
+10tv.com,high,"News, TV or radio site; terms limit use to personal, non-commercial",2026-12-03,https://www.10tv.com/terms
+fleamapket.com,high,Event listing/aggregator site; terms ban scraping or automated collection,2026-12-03,https://www.fleamapket.com/terms-of-service/
