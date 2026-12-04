@@ -36,6 +36,21 @@ checker can spot repeats; the site does not import them from here.
 
 Coverage, and what to work on next: https://www.nearandfarevents.com/admin/coverage (JSON: `/api/coverage`).
 
+## Calendar feeds
+
+`feeds/feeds.csv` lists public calendar feeds (iCal) from vetted sources. The site reads the list every hour
+and checks each feed every 6 hours, adding new events and updating changed ones on its own. Taking a row out
+of the list pauses that feed.
+
+    url,page,name,zipcode,location,category,source_domain,checked
+
+- `url` the feed (.ics, WordPress events page with `?ical=1`, or a Google Calendar public iCal address).
+- `page` the calendar's page on the organizer's site (used as the link when an event has none).
+- `zipcode` the ZIP used for events whose place has no ZIP. `category` blank lets the site choose per event.
+- `source_domain` must be in `sources/allowed.csv`; the feed must be on that domain or Google Calendar, and
+  robots.txt must allow it. `checked` the date it was checked.
+- Check: `node scripts/check-feeds.js`
+
 ## Help directory (Need help? on the map)
 
 Permanent places that help people go under `help/<kind>/`, one CSV per state or region, e.g.
