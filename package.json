@@ -2,6 +2,11 @@
   "name": "nearandfar-event-data",
   "private": true,
   "description": "Event files for nearandfarevents.com. The site imports every CSV under events/ once.",
-  "scripts": { "check": "node scripts/check.js" },
-  "dependencies": { "zipcodes": "^8.0.0" }
+  "scripts": {
+    "check": "node scripts/check.js",
+    "check:listings": "node scripts/check-listings.js"
+  },
+  "dependencies": {
+    "zipcodes": "^8.0.0"
+  }
 }

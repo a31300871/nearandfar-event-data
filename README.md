@@ -51,6 +51,10 @@ of the list pauses that feed.
   robots.txt must allow it. `checked` the date it was checked.
 - Check: `node scripts/check-feeds.js`
 
+## Business directory
+
+`listings/listings.csv` feeds the business directory. Every row must be confirmed from the business's own website: its name, one street address and its phone number. Read the rules in `listings/README.md`, then run `node scripts/check-listings.js` before committing. If you remove a row, its listing comes off the site.
+
 ## Help directory (Need help? on the map)
 
 Permanent places that help people go under `help/<kind>/`, one CSV per state or region, e.g.
