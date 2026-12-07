@@ -2340,3 +2340,19 @@ waynesburgsports.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms 
 ysusports.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms say the sites are for ""personal, noncommercial use"" and ""shall be used only in a noncommercial manner""",2026-12-05
 diosohio.org,medium,0,Episcopal Diocese of Southern Ohio (organizer); robots.txt blocks ClaudeBot; no terms page found,2026-12-05
 montgomeryohio.gov,medium,0,City of Montgomery OH (government); copyright page allows non-commercial use only and says commercial use of site materials is prohibited,2026-12-05
+hillsboroohio.net,medium,,City of Hillsboro OH site; /terms limits printing/downloading to noncommercial personal use only,2026-12-06
+cityofwarrenpa.gov,medium,,robots.txt disallows ClaudeBot and other AI bots for / (no terms ban found),2026-12-06
+franklinpa.gov,medium,,robots.txt disallows ClaudeBot and other AI bots for / (no terms ban found),2026-12-06
+erielibrary.org,medium,,main site erielibrary.org unreachable from our servers so policies could not be read; events are on LibCal at events.erielibrary.org,2026-12-06
+cityofchardon.gov,medium,,robots.txt blocks AI crawlers (ClaudeBot and others listed); no terms ban found,2026-12-06
+cityofgreen.org,medium,,robots.txt (CivicPlus template update) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; currently in allowed.csv,2026-12-06
+clydeohio.org,medium,,robots.txt (CivicPlus template update) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; currently in allowed.csv,2026-12-06
+hudson.oh.us,medium,,robots.txt (CivicPlus template update) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; currently in allowed.csv,2026-12-06
+beavercreekohio.gov,medium,,robots.txt (CivicPlus template update) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; currently in allowed.csv,2026-12-06
+bgohio.gov,medium,,robots.txt (CivicPlus template update) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; currently in allowed.csv,2026-12-06
+clarkcountyohio.gov,medium,,robots.txt (CivicPlus template) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; no terms ban found,2026-12-06
+brookvilleohio.com,medium,,robots.txt (CivicPlus template) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; no terms ban found,2026-12-06
+cityofspringboro.com,medium,,robots.txt (CivicPlus template) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; no terms ban found,2026-12-06
+lovelandoh.gov,medium,,robots.txt (CivicPlus template) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; no terms ban found,2026-12-06
+sidneyoh.com,medium,,robots.txt (CivicPlus template) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; no terms ban found,2026-12-06
+vandaliaohio.org,medium,,robots.txt (CivicPlus template) now disallows /Calendar.aspx and /RSSFeed.aspx for ClaudeBot and other AI crawlers; no terms ban found,2026-12-06

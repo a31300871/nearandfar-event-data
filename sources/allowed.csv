@@ -485,7 +485,6 @@ athletics.stvincent.edu,organizer,2026-12-03,,allows,"No policy found on the hom
 eriephil.org,organizer,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
 blackswampbsa.doubleknot.com,organizer,2026-12-03,https://app.doubleknot.com/softrek-payment-processing-terms-and-conditions-/73932,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 grandviewheights.gov,government,2026-12-03,https://codelibrary.amlegal.com/codes/grandviewhts/latest/overview,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
-lovelandoh.gov,government,2026-12-03,https://www.lovelandoh.gov/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 discoverclarioncounty.com,tourism,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
 carsonstreetpgh.com,organizer,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
 villageofgambier.org,organizer,2026-12-03,https://codelibrary.amlegal.com/codes/gambieroh/latest/overview,no robots.txt,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
@@ -502,7 +501,6 @@ tabermuseum.org,organizer,2026-12-03,,allows,"No policy found on the home page, 
 unioncountyfair.org,organizer,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
 uppersanduskyoh.com,organizer,2026-12-03,https://codelibrary.amlegal.com/codes/uppersandusky/latest/uppersandusky_oh/0-0-0-842,no robots.txt,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 playsylvania.com,organizer,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
-beavercreekohio.gov,government,2026-12-03,https://codelibrary.amlegal.com/codes/beavercreek/latest/overview,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 balletmet.org,organizer,2026-12-03,https://www.balletmet.org/1920s-slang-terms/,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 visitwaynecountyohio.com,tourism,2026-12-03,https://www.visitwaynecountyohio.com/terms-conditions,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 fredericktownohio.net,organizer,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
@@ -654,35 +652,27 @@ eastpalestine-oh.gov,government,2026-12-03,https://eastpalestine-oh.gov/terms-of
 cityofstruthers.com,government,2026-12-03,https://cityofstruthers.com/legal.html,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 campbellohio.gov,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 martinsferry.org,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
-cityofgreen.org,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 visitakron-summit.org,government,2026-12-03,https://www.visitakron-summit.org/privacy-legal/,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 mytwinsburg.com,government,2026-12-03,https://mytwinsburg.com/site/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
-hudson.oh.us,government,2026-12-03,https://hudson.oh.us/site/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 cityofbarberton.com,government,2026-12-03,https://www.cityofbarberton.com/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 cityofnorton.org,government,2026-12-03,https://cityofnorton.org/site/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 fairlawn.us,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 newfranklin.org,government,2026-12-03,https://newfranklin.org/disclaimer,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 cityofwauseon.com,government,2026-12-03,https://www.cityofwauseon.com/site/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
-clydeohio.org,government,2026-12-03,https://clydeohio.org/disclaimer,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 monroeohio.org,government,2026-12-03,https://monroeohio.org/site/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 trentonoh.gov,government,2026-12-03,https://trentonoh.gov/disclaimer,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 hamilton-oh.gov,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
-bgohio.gov,government,2026-12-03,https://www.bgohio.gov/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 rossfordohio.com,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 englewood.oh.us,government,2026-12-03,https://englewood.oh.us/site/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 clayton.oh.us,government,2026-12-03,https://clayton.oh.us/site/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
-cityofspringboro.com,government,2026-12-03,https://cityofspringboro.com/m/NewsFlash/home/detail/157,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
-vandaliaohio.org,government,2026-12-03,https://vandaliaohio.org/disclaimer,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 cityofmiamisburg.com,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 ci.moraine.oh.us,government,2026-12-03,https://ci.moraine.oh.us/legal-notices/,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
-brookvilleohio.com,government,2026-12-03,https://brookvilleohio.com/site/copyright,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 trotwood.org,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 germantown.oh.us,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 irontonohio.org,government,2026-12-03,http://textmygov.com/opt-in-terms-conditions/,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 mariettaoh.net,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 cityofbelpre.com,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 marionohio.us,government,2026-12-03,https://www.marionohio.us/disclaimer,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
-sidneyoh.com,government,2026-12-03,https://sidneyoh.com/disclaimer,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 ioonntogelll.info,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 cityofwellston.org,government,2026-12-03,https://cityofwellston.org/law-director/,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 fairbornoh.gov,government,2026-12-03,https://www.fairbornoh.gov/terms___conditions.php,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
@@ -1265,7 +1255,6 @@ co.champaign.oh.us,government,2026-12-03,,allows,"No policy found on the home pa
 co.hancock.oh.us,government,2026-12-03,https://co.hancock.oh.us/disclaimer,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 co.wyandot.oh.us,government,2026-12-03,https://co.wyandot.oh.us/disclaimer,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 carrollcountyohio.us,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
-clarkcountyohio.gov,government,2026-12-03,https://clarkcountyohio.gov/96/Disclaimer,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 bcohio.gov,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
 co.shelby.oh.us,government,2026-12-03,https://co.shelby.oh.us/Bids.aspx,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 ashtabulacounty.gov,government,2026-12-03,,allows,"No policy found on the home page, events or calendar page, or common policy addresses",Claude bulk audit
@@ -14501,3 +14490,24 @@ stayburroak.com,business,2026-12-05,,allows,"Business's own site. No terms of us
 theadelphia.com,business,2026-12-05,https://policies.google.com/privacy,allows,"Business's own site. Terms of use read; nothing restricting automated reading. Directory uses only its name, address and phone (facts) and links to it.",Claude directory check
 bvhealthsystem.org,business,2026-12-05,,allows,"Business's own site. No terms of use page found. Directory uses only its name, address and phone (facts) and links to it.",Claude directory check
 saunderstheaters.com,business,2026-12-05,,allows,"Business's own site. No terms of use page found. Directory uses only its name, address and phone (facts) and links to it.",Claude directory check
+clermontparks.org,organizer,2026-12-06,https://www.clermontparks.org/privacy-policy/,allows (only admin/system paths disallowed),Clermont County Park District site; only a privacy policy and ADA policy found; nothing on reuse or automated collection,daily finder
+thsarrows.com,organizer,2026-12-06,,robots allows all and explicitly allows ClaudeBot/anthropic-ai,Tecumseh High School's official athletics site (tecumseh.k12.oh.us/tecumseh-athletics redirects here); no terms page found (policy URLs fall back to home); only a privacy link to the host's site; nothing restricting reuse,daily finder
+ntprd.org,government,2026-12-06,,allows all (empty Disallow),National Trail Parks and Recreation District (Springfield OH park district); no terms or privacy page found (policy URLs return the site's 404 page); events shown via the district's public Google Calendar embedded at /calendar/,daily finder
+westcotthouse.org,organizer,2026-12-06,,allows (only Drupal system paths disallowed),Westcott House (Frank Lloyd Wright house museum in Springfield OH) own site; no terms or privacy page found on home or event page or common addresses,daily finder
+gloriatheatre.org,organizer,2026-12-06,,allows (AI bots share the * group; only /config /search /account /api /static disallowed),Gloria Theatre (Urbana OH) own Squarespace site; no terms page found on home or events page or common addresses,daily finder
+springfieldsym.org,organizer,2026-12-06,,allows (Allow: / for *; only lightbox URLs and PetalBot blocked),Springfield Symphony Orchestra (Springfield OH) own Wix site; no terms page found on home or event page or common addresses,daily finder
+milfordohio.org,government,2026-12-06,,no robots.txt (404),City of Milford OH official site; no terms or privacy page found on home or calendar page or common addresses (only municipal code and records policy links),daily finder
+warrenlibrary.org,organizer,2026-12-06,https://warrenlibrary.org/privacy-policy,allows all (User-agent: * Disallow: empty),Warren Public Library's own site; privacy policy only covers visitor data; no terms page and nothing restricting reuse of event facts,https://warrenlibrary.org/events/children-programming/
+franklinareachamber.org,tourism,2026-12-06,,allows /events/details (only search and admin paths disallowed),Franklin Area Chamber of Commerce calendar (GrowthZone); no terms or privacy page found at the usual addresses or in the footer,https://www.franklinareachamber.org/events/calendar/
+hagenhistory.org,organizer,2026-12-06,,allows /events (only admin and form paths disallowed),Hagen History Center (Erie County Historical Society; eriehistory.org redirects here); no terms page found,https://www.hagenhistory.org/events
+pottsvillelibrary.org,organizer,2026-12-06,https://pottsvillelibrary.org/privacy-policy,allows (only /wp-admin/ disallowed),Pottsville Free Public Library's own site; privacy policy only; nothing restricting reuse of event facts,https://www.pottsvillelibrary.org/events/
+orwigsburglibrary.org,organizer,2026-12-06,,no robots.txt (Google Sites),Orwigsburg Area Free Public Library's own Google Sites page; no terms page found,https://www.orwigsburglibrary.org/programs-and-clubs
+stpeterscathedral.org,organizer,2026-12-06,,allows (only lightbox query URLs disallowed),Cathedral of Saint Peter Scranton (Wix site); no terms page found; nothing restricting reuse,https://stpeterscathedral.org/
+eriedowntown.com,organizer,2026-12-06,,allows /events (only admin and form paths disallowed),Erie Downtown Partnership (runs the Perry Square skating rink); no terms page found,https://www.eriedowntown.com/events/skate
+perkasiefd.org,organizer,2026-12-06,,allows (only lightbox/partials/gallery paths blocked),Fire company's own Wix site; no terms page found on home footer or common paths.,daily finder
+hope-cc.org,organizer,2026-12-06,,allows (User-agent * with no disallow),Church's own site; no terms page found on home page or common paths.,daily finder
+oldeconomyvillage.org,organizer,2026-12-06,,allows (only lightbox/partials/gallery paths blocked),Historic site friends group own Wix site; no terms page found on home page or common paths.,daily finder
+visitbelmontcounty.com,tourism,2026-12-06,https://www.visitbelmontcounty.com/privacy/,"allows /event/ pages (robots disallows only the /events/ listing views and eventDate query URLs)","County visitors bureau; privacy policy has no clause on scraping, automated collection or reuse; no terms page found.",daily finder
+brecksvilleucc.org,organizer,2026-12-06,,allows (User-agent * Allow /),Church's own site; no terms page found on home page or common paths.,daily finder
+mentorumc.org,organizer,2026-12-06,,no robots.txt (error page),Church's own site; no terms page found on home page or common paths.,daily finder
+ashlandhistory.org,organizer,2026-12-06,,allows (event pages not disallowed),Ashland County Historical Society own site; no terms page found on home page or common paths.,daily finder
