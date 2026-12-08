@@ -1013,3 +1013,5 @@ drakewell.org,high,"privacy policy: ""You may NOT reproduce or reformat the file
 erieplayhouse.org,high,"privacy policy: ""You may NOT reproduce or reformat the files, pages, images, information and/or materials from this site"" without written permission",2026-12-06,
 discoverpi.com,high,"privacy policy: ""You may NOT reproduce or reformat the files, pages, images, information and/or materials from this site"" without written permission",2026-12-06,
 schuylkillcountypa.gov,high,robots.txt User-agent: * Disallow: / (only named search/social bots allowed),2026-12-06,
+thisiscleveland.com,high,"Terms of use ban ""data mining, robots or similar data gathering or extraction methods"" and limit use to personal use",2026-12-07,https://www.thisiscleveland.com/legal/terms-of-use
+visitdelohio.com,high,"Terms ban access ""through automated or non-human means, whether through a bot, script""; robots.txt also blocks AI crawlers",2026-12-07,https://www.visitdelohio.com/terms-conditions/
