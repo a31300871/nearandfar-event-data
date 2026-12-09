@@ -2410,3 +2410,11 @@ visitlickingcounty.com,medium,0,Could not read the site or its policies from our
 visitmiamicounty.org,medium,0,Could not read the site or its policies from our servers (connection reset),2026-12-07
 ohio.org,medium,,"TourismOhio (state) events listings. Could not read the site or its policies from our servers (site returns an error page to them); terms not yet read, so not cleared",2026-12-08
 agri.ohio.gov,medium,,"Ohio Dept. of Agriculture official fair schedule. Could not read the site or its policies from our servers (site returns an error page to them); terms not yet read, so not cleared",2026-12-08
+events.traveltusc.com,medium,10,"Server returns 403 Forbidden to the ClaudeBot user agent (AI crawler blocked at the server); no terms ban found. Moved from allowed.csv",2026-12-08
+discoverbedfordcounty.com,medium,0,"Bedford County visitors bureau; terms say materials are for ""personal, non-commercial use only"" and not to ""reproduce or republish website content for commercial use""",2026-12-08
+happyvalley.com,medium,0,"Could not read its events or policies from our servers (JavaScript-rendered site; every policy address returns the same app shell)",2026-12-08
+visitchillicotheohio.com,medium,0,Home page returns 403 Forbidden to our servers; policies could not be read,2026-12-08
+erieotters.com,medium,0,Could not read the site from our servers (home page returns an empty shell),2026-12-08
+youngstownphantoms.com,medium,0,"SIDEARM-hosted team site; its linked SIDEARM terms limit use to ""personal, noncommercial use""",2026-12-08
+ppgpaintsarena.com,medium,0,"Arena's own site; terms say content is ""for your personal, non-commercial use"" and may not be copied or republished",2026-12-08
+nationwidearena.com,medium,0,"Arena's own site; terms of use say all content ""may not be reproduced, displayed, modified or otherwise distributed"" (no scraping clause)",2026-12-08

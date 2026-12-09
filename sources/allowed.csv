@@ -145,7 +145,6 @@ mudworksstudio.com,organizer,2026-12-03,,allows,"No policy found on the home pag
 tulsagardencenter.org,organizer,2026-12-03,https://www.tulsagardencenter.org/terms-of-service,allows,Policy read; nothing against automated collection or reuse of event facts,Claude bulk audit
 perry.osu.edu,organizer,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
 lclshome.org,organizer,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
-events.traveltusc.com,tourism,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
 noblecountyohio.gov,government,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
 community-foundation.com,organizer,2026-12-03,,no robots.txt,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
 visitmercercountypa.com,tourism,2026-12-03,,allows,"No policy found on the home page, event page, sitemap or common policy addresses",Claude bulk audit
@@ -14509,3 +14508,9 @@ destinationdayton.org,tourism,2026-12-07,https://www.destinationdayton.org/priva
 visitmedinacounty.com,tourism,2026-12-07,,allows (User-agent * Disallow: empty),Medina County visitors bureau. No policy found on the home page or common policy addresses.,daily finder
 lakecountyohio.org,tourism,2026-12-07,https://www.lakecountyohio.gov/terms-of-use/,allows,"Lake County Ohio visitors bureau; linked terms only bar harvesting personal info such as e-mail addresses, nothing against reuse of event facts.",daily finder
 lancasterparks.com,organizer,2026-12-08,,allows (only /wp-admin blocked),"City parks department's own site. No terms of use page; footer has only a copyright line. Facts and link only, using its public iCal feed.",Claude for Al
+golaurelhighlands.com,tourism,2026-12-08,https://www.golaurelhighlands.com/privacy-policy/,allows (only /plugins/crm/count/ disallowed; crawl-delay 2),Laurel Highlands Visitors Bureau calendar; privacy policy only with no clause on scraping or reuse; no terms page found.,daily finder
+yorkpa.org,tourism,2026-12-08,https://www.yorkpa.org/privacy-policy/,allows (only /cpresources/ /vendor/ /directories/ disallowed),Explore York (York County PA visitors bureau); privacy policy only with nothing restricting reuse; no terms page found.,daily finder
+schuylkill.org,tourism,2026-12-08,https://www.schuylkill.org/privacy-policy/,allows (only /plugins/crm/count/ disallowed; crawl-delay 2),Schuylkill County Visitors Bureau; privacy policy covers personal data only; no terms page or reuse restriction found.,daily finder
+hersheyentertainment.com,organizer,2026-12-08,https://www.hersheyentertainmentandresorts.com/privacy-policy/,allows (only duggmirror blocked),"GIANT Center venue pages (Hershey Entertainment & Resorts); privacy policy only; no terms of use found at /terms-of-use or linked from the venue pages.",daily finder
+1stsummitarena.com,organizer,2026-12-08,,allows (Disallow empty for all agents),"1st Summit Arena @ Cambria County War Memorial, Johnstown (venue's own site). No policy found on home page, events page or common policy addresses.",daily finder
+pplcenter.com,organizer,2026-12-08,https://www.pplcenter.com/privacy-policy,allows (no disallow rules),PPL Center arena's own site (Allentown); privacy policy only; no clause on scraping or reuse of event facts.,daily finder
