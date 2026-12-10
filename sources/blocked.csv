@@ -1017,3 +1017,5 @@ thisiscleveland.com,high,"Terms of use ban ""data mining, robots or similar data
 visitdelohio.com,high,"Terms ban access ""through automated or non-human means, whether through a bot, script""; robots.txt also blocks AI crawlers",2026-12-07,https://www.visitdelohio.com/terms-conditions/
 visitathensohio.com,high,robots.txt asks all crawlers (User-agent: * plus a list of AI bots) to stay off the whole site (Disallow: /),2026-12-08,
 erieevents.com,high,"Terms forbid using ""any robot, spider, or other automatic device"" to access the site and limit use to personal, non-commercial",2026-12-08,https://www.erieevents.com/terms-conditions
+gardenspotvillage.org,high,"Terms forbid copying, reproducing, republishing or distributing any information from the site except a single personal copy",2026-12-09,https://www.gardenspotvillage.org/terms-conditions/
+exploremahoning.com,high,"Policy forbids republishing, reproducing or redistributing any site content (including onto another website) without written consent",2026-12-09,https://exploremahoning.com/privacy-policy/
