@@ -2422,3 +2422,28 @@ visitpa.com,medium,0,Could not read the site or its policies from our servers (h
 experienceberks.com,medium,0,"Could not read the site or its policies from our servers (home page returns 403; visitpaamericana.com redirects here)",2026-12-09
 visitcumberlandvalley.com,medium,0,Could not read the site or its policies from our servers (home page returns 403),2026-12-09
 visitnepa.org,medium,0,Could not read the site or its policies from our servers (home page returns 403),2026-12-09
+grovecityohio.gov,medium,,robots.txt disallows /Calendar.aspx for ClaudeBot and Claude-SearchBot; no terms ban found. Moved from allowed.csv,2026-12-10
+fairfield-city.org,medium,,robots.txt disallows /Calendar.aspx for ClaudeBot and Claude-SearchBot; no terms ban found. Moved from allowed.csv,2026-12-10
+sunburyohio.org,medium,,robots.txt disallows /Calendar.aspx for ClaudeBot and Claude-SearchBot; no terms ban found. Moved from allowed.csv,2026-12-10
+centervilleohio.gov,medium,,robots.txt disallows /Calendar.aspx for ClaudeBot and Claude-SearchBot; no terms ban found,2026-12-10
+metroparks.org,medium,,"robots.txt disallows the whole site for ClaudeBot, Claude-User and anthropic-ai (Five Rivers MetroParks); no terms ban found",2026-12-10
+calvulcans.com,medium,,"SIDEARM athletics site; its linked SIDEARM terms say the sites are for ""personal, noncommercial use"". Moved from allowed.csv",2026-12-10
+pioneers.marietta.edu,medium,,"SIDEARM athletics site; its linked SIDEARM terms say the sites are for ""personal, noncommercial use"". Moved from allowed.csv",2026-12-10
+ursulinearrows.com,medium,,"SIDEARM athletics site; its linked SIDEARM terms say the sites are for ""personal, noncommercial use""",2026-12-10
+gofightingscots.com,medium,,"PennWest Edinboro athletics on SIDEARM; linked SIDEARM terms say the sites are for ""personal, noncommercial use""",2026-12-10
+centercityphila.org,medium,,Terms grant only a limited license to reproduce site content for promoting Center City; other use reserved,2026-12-10
+schlowlibrary.org,medium,,robots.txt disallows ClaudeBot and anthropic-ai site-wide; no terms ban found,2026-12-10
+bte.org,medium,,robots.txt blocks ClaudeBot/anthropic-ai among AI user agents; no terms ban found,2026-12-10
+johnstownsymphony.org,medium,,robots.txt blocks ClaudeBot/anthropic-ai among AI user agents; no terms ban found,2026-12-10
+bloomsburgpa.org,medium,,robots.txt disallows ClaudeBot/anthropic-ai/Claude-Web site-wide; no terms ban found,2026-12-10
+exploretrumbullcounty.com,medium,,Could not read the site or its policies from our servers (403),2026-12-10
+visitgeauga.com,medium,,Could not read the site or its policies from our servers,2026-12-10
+portageparkdistrict.org,medium,,Could not read the site or its policies from our servers,2026-12-10
+cityofxenia.org,medium,,Could not read the site or its policies from our servers (script-rendered),2026-12-10
+johnstowntomahawks.com,medium,,Could not read the site or its policies from our servers,2026-12-10
+mishlertheatre.org,medium,,Could not read the site or its policies from our servers,2026-12-10
+huntingdonpa.org,medium,,Could not read the site or its policies from our servers,2026-12-10
+jimthorpe.org,medium,,Could not read the site or its policies from our servers (robots.txt 403),2026-12-10
+luzernecounty.org,medium,,Could not read the site or its policies from our servers (robots.txt 403),2026-12-10
+quietvalley.org,medium,,Could not read the site or its policies from our servers (406),2026-12-10
+jvbrown.libcal.com,medium,,Library calendar hosted on Springshare LibCal; the vendor platform terms were not reviewed,2026-12-10

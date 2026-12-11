@@ -1019,3 +1019,12 @@ visitathensohio.com,high,robots.txt asks all crawlers (User-agent: * plus a list
 erieevents.com,high,"Terms forbid using ""any robot, spider, or other automatic device"" to access the site and limit use to personal, non-commercial",2026-12-08,https://www.erieevents.com/terms-conditions
 gardenspotvillage.org,high,"Terms forbid copying, reproducing, republishing or distributing any information from the site except a single personal copy",2026-12-09,https://www.gardenspotvillage.org/terms-conditions/
 exploremahoning.com,high,"Policy forbids republishing, reproducing or redistributing any site content (including onto another website) without written consent",2026-12-09,https://exploremahoning.com/privacy-policy/
+royalshockey.com,high,"Terms: ""You may not reproduce, republish, post, transmit... any Material published or provided on this Website"" (ECHL Properties). Moved from allowed.csv; feed removed",2026-12-10,https://royalshockey.com/terms
+calendar.ohio.edu,high,"Localist calendar; terms forbid storing, copying, republishing or scraping",2026-12-10,https://calendar.ohio.edu/terms
+events.lickingcountylibrary.org,high,"robots.txt asks all crawlers to stay off (User-agent: * Disallow: /, except named search and social crawlers)",2026-12-10,
+reservations.geaugaparkdistrict.org,high,robots.txt disallows ClaudeBot and all other crawlers,2026-12-10,
+girardsd.org,high,robots.txt asks all crawlers to stay off (User-agent: * Disallow: /),2026-12-10,
+freelibrary.org,high,robots.txt disallows ClaudeBot and anthropic-ai (Disallow: /),2026-12-10,
+wagnerfreeinstitute.org,high,robots.txt disallows ClaudeBot and anthropic-ai,2026-12-10,
+shermantheater.com,high,"Terms forbid copying, transmitting or reproducing site content without written consent",2026-12-10,
+youngstownlive.com,high,"Mahoning County CVB site; policy bans republishing, reproducing or redistributing site material without written consent",2026-12-10,
