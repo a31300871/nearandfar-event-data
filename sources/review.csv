@@ -2447,3 +2447,55 @@ jimthorpe.org,medium,,Could not read the site or its policies from our servers (
 luzernecounty.org,medium,,Could not read the site or its policies from our servers (robots.txt 403),2026-12-10
 quietvalley.org,medium,,Could not read the site or its policies from our servers (406),2026-12-10
 jvbrown.libcal.com,medium,,Library calendar hosted on Springshare LibCal; the vendor platform terms were not reviewed,2026-12-10
+adventcincy.org,medium,,"Squarespace robots.txt disallows ClaudeBot, anthropic-ai and other AI bots",2026-12-11
+musicatstmary.com,medium,,Squarespace robots.txt disallows ClaudeBot and anthropic-ai,2026-12-11
+faithlifechurch.org,medium,,"Terms of Use forbid copying, reproducing, archiving or distributing site content without written permission",2026-12-11
+ccchapel.com,medium,,Privacy & terms page says downloaded material is for personal use only and content is under a Creative Commons NonCommercial license,2026-12-11
+cincinnaticathedral.com,medium,,"Returns 403 to plain automated requests for home page and policy paths, so terms could not be read (it has a public iCal feed at /events/?ical=1 with 30 events)",2026-12-11
+stpaulscle.org,medium,,Returns 403 to all requests; terms could not be read,2026-12-11
+cathedralaoc.org,medium,,Returns 403 to all requests; terms could not be read,2026-12-11
+clermont.events.mylibrary.digital,medium,,Clermont County Public Library event calendar host returns a Cloudflare challenge; could not read robots.txt or terms,2026-12-11
+northunionfarmersmarket.org,medium,,"robots.txt blocks ClaudeBot, anthropic-ai and other AI bots (Squarespace AI-block)",2026-12-11
+downtowncleveland.com,medium,,robots.txt blocks ClaudeBot and anthropic-ai (Squarespace AI-block),2026-12-11
+worthingtonpartnership.org,medium,,robots.txt blocks ClaudeBot and anthropic-ai (Squarespace AI-block); runs the Worthington Farmers Market,2026-12-11
+lakeerieshores.com,medium,,"terms-of-use: material may be downloaded for personal, non-commercial use only",2026-12-11
+germaniasociety.com,medium,,robots allows (only /export-events/ blocked) but privacy/terms page is script-obfuscated and could not be read,2026-12-11
+gervasivineyard.com,medium,,home page returns a ~5 KB bot-challenge page; terms could not be read,2026-12-11
+clevelandflea.com,medium,,home page returns a 114-byte stub (JS/redirect); terms could not be read,2026-12-11
+lourdesathletics.com,medium,,"SIDEARM terms: ""personal, noncommercial use""",2026-12-11
+wittenbergtigers.com,medium,,returns 403 to our requests; robots/terms unreadable,2026-12-11
+defianceathletics.com,medium,,returns 403 to our requests; robots/terms unreadable,2026-12-11
+mvnucougars.com,medium,,returns 403 to our requests; robots/terms unreadable,2026-12-11
+rioredstorm.com,medium,,returns 403 to our requests; robots/terms unreadable,2026-12-11
+readingbluedevilathletics.com,medium,,returns 403; also a Bound-platform athletics site,2026-12-11
+hlsdsports.com,medium,,returns 403; robots/terms unreadable,2026-12-11
+hornetcountry.com,medium,,returns 403; robots/terms unreadable,2026-12-11
+hbgdiocese.org,medium,,"terms-of-use says no materials may be copied, downloaded, reproduced, republished without written permission",2026-12-11
+lititzpa.com,medium,,"terms-of-use: personal use only, must not republish/redistribute; robots blocks AI agents (Squarespace)",2026-12-11
+calvarypgh.org,medium,,robots.txt blocks ClaudeBot/anthropic-ai (Squarespace AI-bot block),2026-12-11
+orchardhillchurch.com,medium,,robots.txt blocks ClaudeBot/anthropic-ai,2026-12-11
+fpcphila.org,medium,,robots.txt blocks ClaudeBot/anthropic-ai,2026-12-11
+shadysidepres.org,medium,,robots.txt disallows ClaudeBot/anthropic-ai,2026-12-11
+derrypres.org,medium,,robots.txt disallows AI agents (ClaudeBot etc.),2026-12-11
+fpco.org,medium,,robots.txt lists AI agents (Squarespace AI-bot block),2026-12-11
+wmchapel.org,medium,,robots.txt blocks AI agents (Squarespace),2026-12-11
+fpcstroudsburg.org,medium,,robots.txt blocks AI agents (Squarespace),2026-12-11
+christchurchphila.org,medium,,Cloudflare challenge; robots/policy could not be read,2026-12-11
+abingtonpa.gov,medium,,robots.txt (CivicPlus rule added 2026-10-20) disallows ClaudeBot/Claude-SearchBot from /calendar.aspx and /common/modules/icalendar/,2026-12-11
+philalandmarks.org,medium,,Squarespace robots.txt blocks ClaudeBot and anthropic-ai,2026-12-11
+ricesmarket.com,medium,,robots.txt names ClaudeBot/anthropic-ai in its AI-bot block group (Squarespace default),2026-12-11
+leesportmarket.com,medium,,robots.txt names ClaudeBot/anthropic-ai in its AI-bot block group (Squarespace default),2026-12-11
+esperanzaartscenter.us,medium,,every page incl. robots-allowed pages and policy paths returned 403; could not read policy,2026-12-11
+athletics.desales.edu,medium,,"Passes check.js as a subdomain of allowed desales.edu, but the site is SIDEARM and its footer links sidearmsports.com/terms-of-service (""personal, noncommercial use""); not used",2026-12-11
+athletics.holyfamily.edu,medium,,"Passes check.js as a subdomain of allowed holyfamily.edu, but the site is SIDEARM and its footer links sidearmsports.com/terms-of-service; not used",2026-12-11
+goexplorers.com,medium,,"La Salle athletics; SIDEARM, footer links sidearmsports.com/terms-of-service (personal, noncommercial)",2026-12-11
+clariongoldeneagles.com,medium,,"Clarion athletics; SIDEARM, footer links sidearmsports.com/terms-of-service",2026-12-11
+gomightymacs.com,medium,,"Immaculata athletics; SIDEARM, footer links sidearmsports.com/terms-of-service",2026-12-11
+gopresidents.com,medium,,"Washington & Jefferson athletics; SIDEARM, footer links sidearmsports.com/terms-of-service",2026-12-11
+gochathamcougars.com,medium,,"Chatham athletics; SIDEARM, footer links sidearmsports.com/terms-of-service",2026-12-11
+griffinathletics.com,medium,,"Chestnut Hill athletics; SIDEARM, footer links sidearmsports.com/terms-of-service",2026-12-11
+cairnhighlanders.com,medium,,"Cairn University athletics; SIDEARM, footer links sidearmsports.com/terms-of-service",2026-12-11
+bacathletics.com,medium,,Bryn Athyn athletics (Squarespace); robots.txt blocks ClaudeBot and anthropic-ai,2026-12-11
+readingroyals.com,medium,,"Reading Royals; www site returns a bot-challenge page, robots/terms could not be read (bare domain redirects to a domain sale page)",2026-12-11
+athletics.scranton.edu,medium,,"SIDEARM athletics site (passes check via allowed scranton.edu) whose footer links sidearmsports.com/terms-of-service (""personal, noncommercial use"")",2026-12-11
+athletics.geneva.edu,medium,,"SIDEARM athletics site (passes check via allowed geneva.edu) whose footer links sidearmsports.com/terms-of-service (""personal, noncommercial use"")",2026-12-11
