@@ -2499,3 +2499,7 @@ bacathletics.com,medium,,Bryn Athyn athletics (Squarespace); robots.txt blocks C
 readingroyals.com,medium,,"Reading Royals; www site returns a bot-challenge page, robots/terms could not be read (bare domain redirects to a domain sale page)",2026-12-11
 athletics.scranton.edu,medium,,"SIDEARM athletics site (passes check via allowed scranton.edu) whose footer links sidearmsports.com/terms-of-service (""personal, noncommercial use"")",2026-12-11
 athletics.geneva.edu,medium,,"SIDEARM athletics site (passes check via allowed geneva.edu) whose footer links sidearmsports.com/terms-of-service (""personal, noncommercial use"")",2026-12-11
+lcbcchurch.com,medium,,"Church's own site; terms say use is ""solely for your personal, non-commercial use"" (terms marked under construction)",2026-12-15
+bodyzonesports.com,medium,,"Organizer's own site; terms allow only a single copy ""for offline, personal, non-commercial use"" and no reproduction without written permission",2026-12-15
+diopitt.org,medium,,"Could not read the site, robots.txt or its policies from our servers (bot challenge, HTTP 403)",2026-12-15
+gracechurches.org,medium,,"Could not read the site or its policies from our servers (bot challenge, HTTP 403)",2026-12-15
