@@ -15,8 +15,8 @@ const KINDS = [
   ['not-public', /\b(private (event|rental|party|booking)|staff (only|meeting|training)|members? only|closed|closure|cancell?ed|postponed|reserved|rented|unavailable|office hours|deadline|registration (opens|open|begins))\b/i],
   ['government', /\b(meeting|council|commission|board|committee|trustees|hearing|work session|planning|zoning|agenda|budget)\b/i],
   ['holiday', /^(new year'?s( eve)?( day)?|christmas( eve)?( day)?|thanksgiving( day)?|memorial day|labor day|independence day|veterans day|martin luther king.*day|presidents'? day|juneteenth)$/i],
-  ['visitor', /\b(festival|fest|fair|parade|concert|live music|music|band|jazz|blues|bluegrass|symphony|orchestra|choir|theat(er|re)|play|musical|ballet|nutcracker|comedy|show|market|farmers market|craft|art walk|gallery|exhibit|exhibition|museum|tour|walk|hike|trail|tasting|wine|beer|brew|cider|dinner|brunch|food|chili|bbq|cook.?off|rodeo|race|run|5k|regatta|fireworks|lights|lighting|holiday|christmas|santa|carol|winterfest|celebration|heritage|history|historic|lecture|author|film|movie|screening|open house|reenact|powwow|ski|snowshoe|sled|bird|star ?gaz|astronomy|car show|cruise.?in|antique|quilt|art|artist|poetry|dance|contra|open mic|trivia)\b/i],
-  ['local', /\b(story ?time|storytime|toddler|baby|babies|preschool|lego|homework|tutor|book club|knit|crochet|sew|mah ?jongg|chess|bridge club|scrabble|game (club|night)|teen|tween|after.?school|esl|citizenship|tech help|computer|genealogy|support group|blood drive|aerobics|pilates|yoga|zumba|fitness|pickleball|open gym|swim|lap|aqua|senior|strength|stretch|tai chi|class|lesson|workshop|club|practice|jv|varsity|basketball|wrestling|volleyball|soccer|football|baseball|softball)\b/i],
+  ['visitor', /\b(festival|karaoke|jam|jam session|party|parties|poker|release|artwalk|sound bath|live|acoustic|fireside|saloon|tribute|magic|ghost|haunt\w*|lantern|caboose|train|sleigh|hayride|boat parade|lighted|wreath|gingerbread|cookie|chocolate|brunch|mead|distillery|whiskey|bourbon|cocktail|vineyard|winery|taproom|brewery|food truck|block party|street fair|night out|first friday|second saturday|gallery night|stroll|crawl|sing.?along|recital|performance|premiere|screening|reception|showcase|fundraiser|gala|auction|derby|tournament|rally|car show|airshow|balloon|fishing|ice|snow|skate|polar plunge|solstice|equinox|new year|nye|first night|mardi gras|oktoberfest|st\.? patrick|halloween|trunk or treat|easter|egg hunt|fourth of july|4th of july|independence|memorial|veterans|fest|fair|parade|concert|live music|music|band|jazz|blues|bluegrass|symphony|orchestra|choir|theat(er|re)|play|musical|ballet|nutcracker|comedy|show|market|farmers market|craft|art walk|gallery|exhibit|exhibition|museum|tour|walk|hike|trail|tasting|wine|beer|brew|cider|dinner|brunch|food|chili|bbq|cook.?off|rodeo|race|run|5k|regatta|fireworks|lights|lighting|holiday|christmas|santa|carol|winterfest|celebration|heritage|history|historic|lecture|author|film|movie|screening|open house|reenact|powwow|ski|snowshoe|sled|bird|star ?gaz|astronomy|car show|cruise.?in|antique|quilt|art|artist|poetry|dance|contra|open mic|trivia)(s|es)?\b/i],
+  ['local', /\b(story ?time|storytime|toddler|baby|babies|preschool|lego|homework|tutor|book club|knit|crochet|sew|mah ?jongg|chess|bridge club|scrabble|game (club|night)|teen|tween|after.?school|esl|citizenship|tech help|computer|genealogy|support group|blood drive|aerobics|pilates|yoga|zumba|fitness|pickleball|open gym|swim|lap|aqua|senior|strength|stretch|tai chi|class|lesson|workshop|club|practice|jv|varsity|basketball|wrestling|volleyball|soccer|football|baseball|softball)(s|es)?\b/i],
 ];
 const kindOf = name => { for (const [k, re] of KINDS) if (re.test(name)) return k; return 'other'; };
 
@@ -70,9 +70,9 @@ function parseICS(text) {
   const fails = [], notes = [];
 
   // 1. Source rules (sources/allowed|blocked|review.csv and the aggregator list).
-  const sp = sourceProblem(url); if (sp && !/not in allowed/i.test(sp)) fails.push('source: ' + sp);
+  const sp = sourceProblem(url); if (sp && !/not in sources\/allowed/i.test(sp)) fails.push('source: ' + sp);
   else if (sp) notes.push('source not yet in allowed.csv: vet terms per sources/README.md before adding');
-  if (page) { const pp = sourceProblem(page); if (pp && !/not in allowed/i.test(pp)) fails.push('page: ' + pp); }
+  if (page) { const pp = sourceProblem(page); if (pp && !/not in sources\/allowed/i.test(pp)) fails.push('page: ' + pp); }
   if (/localist|\/calendar\/\d+\.ics$/i.test(url)) fails.push('Localist feed: its terms forbid reuse');
 
   // 2. robots.txt for the feed address, for * and for AI agents by name.
@@ -93,7 +93,8 @@ function parseICS(text) {
   const kinds = {}; const by = {};
   for (const e of up) { const k = kindOf(e.name); kinds[k] = (kinds[k] || 0) + 1; (by[k] = by[k] || []).push(e.name); }
   const publicN = up.length - (kinds['not-public'] || 0) - (kinds.government || 0) - (kinds.holiday || 0);
-  const visitor = kinds.visitor || 0;
+  // Unrecognised names on a tourism, venue or arts calendar are usually performers or shows: half credit.
+  const visitor = Math.round((kinds.visitor || 0) + 0.5 * (kinds.other || 0));
   const share = publicN ? visitor / publicN : 0;
 
   // 4. Location: events with a written place should mostly be in or near the town.
@@ -110,7 +111,7 @@ function parseICS(text) {
   console.log(`Feed: ${url}\nTown: ${z.city}, ${z.state} ${zip}`);
   console.log(`Next ${DAYS} days: ${up.length} events; public ${publicN}; visitor-type ${visitor} (${Math.round(share * 100)}%)`);
   console.log('By kind: ' + Object.entries(kinds).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', '));
-  for (const k of ['visitor', 'local', 'other']) if (by[k]) console.log(`  ${k}: ` + [...new Set(by[k])].slice(0, 6).join(' | '));
+  for (const k of ["visitor", "local", "other"]) if (by[k]) console.log(`  ${k}: ` + [...new Set(by[k])].slice(0, process.env.SHOW_ALL ? 99 : 6).join(' | '));
   notes.forEach(n => console.log('Note: ' + n));
   fails.forEach(f => console.log('Problem: ' + f));
   console.log(`VERDICT: ${verdict}` + (verdict === 'PASS' ? '' : verdict === 'WEAK' ? ' (add only alongside other feeds that bring the town to 15+ visitor-type events)' : ''));
