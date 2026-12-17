@@ -2507,3 +2507,4 @@ moravian.org,medium,16,"Moravian Church's own site; Cloudflare-managed robots.tx
 heartofpa.com,medium,30,"Columbia-Montour visitors bureau (Experience the Heart of PA); Cloudflare-managed robots.txt disallows ClaudeBot; only a privacy policy found. Has a public iCal feed (/events/?ical=1) if cleared",2026-12-16
 parkcityhistory.org,medium,0,robots.txt blocks AI tools (ClaudeBot and others); no terms ban found,2026-12-17
 taosskivalley.com,medium,0,Ski resort site listing other organizers' events (aggregator-like); terms not found,2026-12-17
+durangoco.gov,medium,0,"Web Policies page prohibits 'use of the system for commercial or personal gain' (context unclear; may cover only staff/posting); Event Calendar cat 22 has ~66 events in 45 days",2026-12-17
