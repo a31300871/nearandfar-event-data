@@ -2503,3 +2503,5 @@ lcbcchurch.com,medium,,"Church's own site; terms say use is ""solely for your pe
 bodyzonesports.com,medium,,"Organizer's own site; terms allow only a single copy ""for offline, personal, non-commercial use"" and no reproduction without written permission",2026-12-15
 diopitt.org,medium,,"Could not read the site, robots.txt or its policies from our servers (bot challenge, HTTP 403)",2026-12-15
 gracechurches.org,medium,,"Could not read the site or its policies from our servers (bot challenge, HTTP 403)",2026-12-15
+moravian.org,medium,16,"Moravian Church's own site; Cloudflare-managed robots.txt disallows ClaudeBot (Allow: / for other agents); no terms page found",2026-12-16
+heartofpa.com,medium,30,"Columbia-Montour visitors bureau (Experience the Heart of PA); Cloudflare-managed robots.txt disallows ClaudeBot; only a privacy policy found. Has a public iCal feed (/events/?ical=1) if cleared",2026-12-16
