@@ -50,6 +50,16 @@ of the list pauses that feed.
 - `source_domain` must be in `sources/allowed.csv`; the feed must be on that domain or Google Calendar, and
   robots.txt must allow it. `checked` the date it was checked.
 - Check: `node scripts/check-feeds.js`
+- Score a feed BEFORE adding it: `node scripts/score-feed.js <feed url> <zipcode> [--page <events page>]`.
+  It checks the source lists, robots.txt (for all crawlers and for ClaudeBot/Claude-User/anthropic-ai by
+  name), that the feed is a real iCal feed, and that located events are within 15 miles of the ZIP (regional
+  calendars fail). Then it sorts the next 45 days by kind: visitor-type (festivals, music, theater, markets,
+  tours, food and drink, holiday events), local (storytime, clubs, classes, fitness, school sports),
+  government, holidays and not-public entries.
+  - PASS: 10+ visitor-type events and at least half of the public events are visitor-type. Add it.
+  - WEAK: 5+ visitor-type events. Add only together with other feeds that bring the town to 15+.
+  - FAIL: breaks a source rule, or too few visitor-type events. Don't add it. A robots.txt block on AI tools
+    sends the domain to `sources/review.csv`; a block on all crawlers sends it to `sources/blocked.csv`.
 
 ## Business directory
 
