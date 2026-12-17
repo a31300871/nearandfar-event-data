@@ -61,6 +61,12 @@ of the list pauses that feed.
   - FAIL: breaks a source rule, or too few visitor-type events. Don't add it. A robots.txt block on AI tools
     sends the domain to `sources/review.csv`; a block on all crawlers sends it to `sources/blocked.csv`.
 
+## Permission requests
+
+`outreach/queue.csv` lists good calendars we can't use under the source rules but whose owner could simply say
+yes. See `outreach/README.md`. Nothing here is emailed until the permissions mailbox is set up, and nothing is
+used for events until written permission arrives. Check: `node scripts/check-outreach.js`
+
 ## Business directory
 
 `listings/listings.csv` feeds the business directory. Every row must be confirmed from the business's own website: its name, one street address and its phone number. Read the rules in `listings/README.md`, then run `node scripts/check-listings.js` before committing. If you remove a row, its listing comes off the site.

@@ -98,11 +98,14 @@ function parseICS(text) {
   const share = publicN ? visitor / publicN : 0;
 
   // 4. Location: events with a written place should mostly be in or near the town.
-  const placeOK = e => { const l = e.loc.toLowerCase(); if (!l) return null; if (l.includes(zip) || l.includes(z.city.toLowerCase())) return true; const zm = l.match(/\b(\d{5})\b/); if (zm) { const d = zipcodes.distance(zip, zm[1]); return d != null && d <= 15; } return null; };
+  const ST = /(?:^|[,\s])([A-Z]{2})(?:[,\s]+\d{5}|\s*,?\s*(?:United States|USA|US)?\s*$)/;
+  const placeOK = e => { const st = (e.loc.replace(/\\,/g, ',').match(ST) || [])[1]; if (st && st !== z.state) return false; const l = e.loc.toLowerCase(); if (!l) return null; if (l.includes(zip) || l.includes(z.city.toLowerCase())) return true; const zm = l.match(/\b(\d{5})\b/); if (zm) { const d = zipcodes.distance(zip, zm[1]); return d != null && d <= 15; } return null; };
   const judged = up.map(placeOK).filter(x => x !== null);
   const far = judged.filter(x => x === false).length;
   if (judged.length >= 5 && far / judged.length > 0.25) fails.push(`${far} of ${judged.length} located events are more than 15 miles from ${z.city} (regional calendar: use a town-only feed or skip)`);
 
+  // Quality alone (ignoring source rules): decides whether a blocked or held site is worth a permission email.
+  const quality = (visitor >= MIN_VISITOR && share >= MIN_SHARE) ? 'PASS' : (visitor >= WEAK_VISITOR ? 'WEAK' : 'FAIL');
   // Verdict.
   let verdict = 'FAIL';
   if (!fails.length) verdict = (visitor >= MIN_VISITOR && share >= MIN_SHARE) ? 'PASS' : (visitor >= WEAK_VISITOR ? 'WEAK' : 'FAIL');
@@ -114,6 +117,7 @@ function parseICS(text) {
   for (const k of ["visitor", "local", "other"]) if (by[k]) console.log(`  ${k}: ` + [...new Set(by[k])].slice(0, process.env.SHOW_ALL ? 99 : 6).join(' | '));
   notes.forEach(n => console.log('Note: ' + n));
   fails.forEach(f => console.log('Problem: ' + f));
+  console.log(`QUALITY: ${quality} (events only, ignoring source rules)`);
   console.log(`VERDICT: ${verdict}` + (verdict === 'PASS' ? '' : verdict === 'WEAK' ? ' (add only alongside other feeds that bring the town to 15+ visitor-type events)' : ''));
   process.exit(verdict === 'FAIL' ? 1 : 0);
 })();

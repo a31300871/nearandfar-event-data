@@ -2511,7 +2511,7 @@ durangoco.gov,medium,0,"Web Policies page prohibits 'use of the system for comme
 visiteurekasprings.com,medium,0,"robots.txt blocks ClaudeBot, anthropic-ai and Claude-Web by name (missed in first check 2026-12-17; feed removed same day)",2026-12-17
 cooperstownny.gov,medium,0,robots.txt blocks ClaudeBot and anthropic-ai by name,2026-12-17
 boonenc.gov,medium,0,robots.txt blocks ClaudeBot and anthropic-ai by name,2026-12-17
-discoverbrunswick.com,medium,0,robots.txt blocks ClaudeBot and anthropic-ai by name (feed has ~22 visitor-type events in 45 days),2026-12-17
+discoverbrunswick.com,medium,0,robots.txt blocks ClaudeBot and anthropic-ai by name (Brunswick GA visitor site; feed has ~22 visitor-type events in 45 days),2026-12-17
 smithfieldcity.org,medium,0,robots.txt blocks ClaudeBot by name,2026-12-17
 visitwinona.com,medium,0,"Terms: personal use only; 'must not republish material' (feed has ~29 visitor-type events in 45 days)",2026-12-17
 visitpickens.org,medium,0,Site is behind a Cloudflare challenge; policies could not be read,2026-12-17
