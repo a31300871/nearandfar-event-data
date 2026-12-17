@@ -1035,3 +1035,5 @@ theclevelandcrunch.com,high,"DigitalShift platform terms ban ""automated scrapin
 christchurchwilliamsport.org,high,terms ban scraping/harvesting or automated access,2026-12-11,
 trinity-williamsport.diocpa.org,high,terms ban scraping/harvesting or automated access (shared diocpa.org platform terms),2026-12-11,
 thefoodtrust.org,high,"terms of use ban using automated means incl. bots, scrapers and data miners; also limit use to non-commercial",2026-12-11,
+summitco.librarycalendar.com,high,robots.txt asks all crawlers to stay off (User-agent: * Disallow: /),2026-12-17,
+tetoncounty.librarycalendar.com,high,robots.txt asks all crawlers to stay off (redirects to tclib.org; User-agent: * Disallow: /),2026-12-17,
