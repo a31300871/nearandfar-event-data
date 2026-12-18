@@ -2515,3 +2515,24 @@ discoverbrunswick.com,medium,0,robots.txt blocks ClaudeBot and anthropic-ai by n
 smithfieldcity.org,medium,0,robots.txt blocks ClaudeBot by name,2026-12-17
 visitwinona.com,medium,0,"Terms: personal use only; 'must not republish material' (feed has ~29 visitor-type events in 45 days)",2026-12-17
 visitpickens.org,medium,0,Site is behind a Cloudflare challenge; policies could not be read,2026-12-17
+visitlycomingcounty.com,medium,16,"Tourism site (Lycoming County Visitors Bureau); terms limit use to personal, non-commercial transitory use",2026-12-17
+icbvm.org,medium,0,"Parish own site (Immaculate Conception BVM, Douglassville PA); terms of use limit content to personal, non-commercial use",2026-12-17
+goashlandeagles.com,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+marywoodpacers.com,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+jeffersonrams.com,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+pctwildcats.com,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+lulions.com,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+athletics.mountunion.edu,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+athletics.kenyon.edu,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+athletics.case.edu,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+athletics.scranton.edu,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+athletics.lycoming.edu,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+athletics.stvincent.edu,medium,0,"SIDEARM athletics site; footer links SIDEARM terms (sidearmsports.com/terms-of-service) which limit use to personal, noncommercial",2026-12-17
+wccc.prestosports.com,medium,0,"PrestoSports-hosted athletics site; Cloudflare blocks our requests so robots.txt and terms could not be read",2026-12-17
+experiencebutler.com,medium,0,"Butler County PA tourism bureau (visitbutlercounty.com redirects here); robots allows, but its privacy-policy-terms-of-use page says no part may be copied or reproduced in any form without prior written consent of EBC",2026-12-17
+samparish.org,medium,0,"St. Angela Merici (Fairview Park) Squarespace robots.txt blocks ClaudeBot/anthropic-ai, and terms limit copying to personal, noncommercial use",2026-12-17
+stcoletteparish.com,medium,0,St. Colette (Brunswick) Squarespace robots.txt blocks ClaudeBot/anthropic-ai and other AI tools,2026-12-17
+basilthegreat.org,medium,0,St. Basil the Great (Brecksville) terms of service load from a third-party script and could not be read,2026-12-17
+ststephen.ws,medium,0,St. Stephen parish robots.txt returns HTTP 500 so it could not be read,2026-12-17
+cliveden.org,medium,0,robots.txt blocks AI tools (ClaudeBot and others) by name,2026-12-17
+holyfamilyparishnavarre.org,medium,0,Holy Family Parish (Navarre) robots.txt could not be fetched (connection failed),2026-12-17

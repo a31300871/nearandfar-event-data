@@ -1045,3 +1045,6 @@ columbus.org,high,robots.txt disallows the iCal feed for all crawlers,2026-12-17
 eagleriver.org,high,robots.txt disallows ?ical= for all crawlers,2026-12-17,
 visitbend.com,high,robots.txt disallows the iCal feed for all crawlers,2026-12-17,
 exploreshipshewana.com,high,robots.txt disallows the iCal feed for all crawlers; calendar is regional,2026-12-17,
+chestnuthillpa.com,high,robots.txt disallows all query URLs (/*?) including the iCal feed for all crawlers,2026-12-17,
+goggleworks.org,high,robots.txt disallows the iCal feed (ical=1) for all crawlers,2026-12-17,
+williamsportsymphony.org,high,robots.txt disallows the iCal feed and event list views for all crawlers,2026-12-17,
