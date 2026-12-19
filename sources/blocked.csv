@@ -1048,3 +1048,9 @@ exploreshipshewana.com,high,robots.txt disallows the iCal feed for all crawlers;
 chestnuthillpa.com,high,robots.txt disallows all query URLs (/*?) including the iCal feed for all crawlers,2026-12-17,
 goggleworks.org,high,robots.txt disallows the iCal feed (ical=1) for all crawlers,2026-12-17,
 williamsportsymphony.org,high,robots.txt disallows the iCal feed and event list views for all crawlers,2026-12-17,
+reservations.woodcountyparkdistrict.org,high,robots.txt User-agent: * Disallow: / and ClaudeBot Disallow: /; Wood County Park District program registration site,2026-12-18,
+uppersandusky-oh.whofi.com,high,robots.txt User-agent: * Disallow: / (library calendar hosted by vendor whofi; Upper Sandusky / Tiffin-Seneca / Lima public libraries),2026-12-18,https://whofi.com/terms-and-conditions/
+tiffin-oh.whofi.com,high,robots.txt User-agent: * Disallow: / (library calendar hosted by vendor whofi; Upper Sandusky / Tiffin-Seneca / Lima public libraries),2026-12-18,https://whofi.com/terms-and-conditions/
+lima-main-oh.whofi.com,high,robots.txt User-agent: * Disallow: / (library calendar hosted by vendor whofi; Upper Sandusky / Tiffin-Seneca / Lima public libraries),2026-12-18,https://whofi.com/terms-and-conditions/
+lancastercountypa.gov,high,robots.txt disallows /Calendar.aspx and calendar/iCal paths for all crawlers,2026-12-18,
+constitutioncenter.org,high,"Terms forbid using any robot, spider or other automatic device to access the site, including for copying",2026-12-18,https://www.constitutioncenter.org/about/terms-of-use-and-privacy-policy

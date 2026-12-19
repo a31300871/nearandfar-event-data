@@ -2536,3 +2536,27 @@ basilthegreat.org,medium,0,St. Basil the Great (Brecksville) terms of service lo
 ststephen.ws,medium,0,St. Stephen parish robots.txt returns HTTP 500 so it could not be read,2026-12-17
 cliveden.org,medium,0,robots.txt blocks AI tools (ClaudeBot and others) by name,2026-12-17
 holyfamilyparishnavarre.org,medium,0,Holy Family Parish (Navarre) robots.txt could not be fetched (connection failed),2026-12-17
+destinationdowntownlancaster.com,medium,0,robots.txt blocks AI tools (anthropic-ai and others) by name; terms not checked,2026-12-18
+tourlakecounty.com,medium,0,Lake County Visitors Bureau; terms (on /privacy-policy) limit use to individual non-business use and bar copying or commercial use,2026-12-18
+thelodgeatgeneva.com,medium,0,Lodge at Geneva-on-the-Lake; robots allows but Cloudflare challenge blocked event page and policy pages so terms could not be read,2026-12-18
+cpl.libcal.com,medium,0,Cleveland Public Library LibCal calendar (cpl.org/events redirects here); robots.txt blocks GPTBot (AI tool) though not ClaudeBot,2026-12-18
+geaugalibrary.libcal.com,medium,0,Geauga County Public Library LibCal calendar; robots.txt blocks GPTBot (AI tool) though not ClaudeBot,2026-12-18
+wcparks.org,medium,0,"robots.txt blocks AI tools (GPTBot, PerplexityBot, CCBot etc.); Wood County Park District; its program calendar lives on the blocked reservations subdomain",2026-12-18
+jampd.com,medium,0,robots.txt (Cloudflare managed) blocks AI tools (claudebot, anthropic-ai); Johnny Appleseed Metro Parks (Lima) calendar,2026-12-18
+santander-arena.com,medium,0,Terms and event pages return 406 to our client; policies could not be read,2026-12-18
+lclibs.org,medium,0,Site returns 403 bot challenge; policies could not be read,2026-12-18
+hamburgpa.org,medium,0,robots.txt blocks ClaudeBot/anthropic-ai/Claude-Web; site returns 403 to our client,2026-12-18
+koziarschristmasvillage.com,medium,0,"Privacy/legal text limits site use to planning a visit and bars copying or distributing materials, including commercial use",2026-12-18
+historicbethlehem.org,medium,0,"Organizer's own site but terms say contents are for personal, educational, non-commercial use only",2026-12-18
+visithonesdalepa.com,medium,0,Could not read the site or its policies from our servers (Cloudflare/WP Engine firewall blocked the calendar page),2026-12-18
+visitluzernecounty.com,medium,0,robots.txt disallows /calendar.aspx for ClaudeBot/Claude-SearchBot/GPTBot (AI tools blocked); no terms ban checked,2026-12-18
+jaha.org,medium,0,robots.txt disallows ClaudeBot by name (Johnstown Area Heritage Association); no terms ban checked,2026-12-18
+kennywood.com,medium,0,site and robots.txt return Akamai Access Denied to our fetcher so policies could not be read,2026-12-18
+hersheypark.com,medium,0,"Organizer site (Hershey Entertainment & Resorts); HE&R Conditions of Use (hersheyentertainmentandresorts.com/conditions-of-use/) say no materials from the Sites may be copied, distributed or used in any other way including commercial use. Same conditions appear to cover hersheyentertainment.com and hersheybears.com, which are currently allowed",2026-12-18
+pleasetouchmuseum.org,medium,0,"Organizer site; terms of use limit copies of pages to personal, non-commercial use",2026-12-18
+penn.museum,medium,0,Home page and policy pages returned HTTP 406 to our fetcher; policies could not be read,2026-12-18
+amrevmuseum.org,medium,0,Home page and policy pages returned HTTP 403 to our fetcher; policies could not be read,2026-12-18
+mydiscoveryspace.org,medium,0,Site (incl. robots.txt) returned HTTP 406 to our fetcher; policies could not be read,2026-12-18
+countytheater.org,medium,0,Site (incl. robots.txt) returned HTTP 406 to our fetcher; policies could not be read,2026-12-18
+harrisburgpa.gov,medium,0,"Behind a Cloudflare challenge (HTTP 403 on robots.txt, home and event pages); policies could not be read",2026-12-18
+itourcolumbiamontour.com,medium,17,"Older alias domain of heartofpa.com (Columbia-Montour Visitors Bureau), which is in review because its robots.txt blocks AI tools; same calendar, so held with heartofpa.com rather than used to route around that block",2026-12-18
