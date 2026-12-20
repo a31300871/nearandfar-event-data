@@ -2560,3 +2560,9 @@ mydiscoveryspace.org,medium,0,Site (incl. robots.txt) returned HTTP 406 to our f
 countytheater.org,medium,0,Site (incl. robots.txt) returned HTTP 406 to our fetcher; policies could not be read,2026-12-18
 harrisburgpa.gov,medium,0,"Behind a Cloudflare challenge (HTTP 403 on robots.txt, home and event pages); policies could not be read",2026-12-18
 itourcolumbiamontour.com,medium,17,"Older alias domain of heartofpa.com (Columbia-Montour Visitors Bureau), which is in review because its robots.txt blocks AI tools; same calendar, so held with heartofpa.com rather than used to route around that block",2026-12-18
+thechiller.com,medium,0,"Ice rink's own site (Chiller ice rinks, Columbus area); robots.txt disallows ClaudeBot, anthropic-ai and Claude-Web site-wide (AI-tool block)",2026-12-19
+fairfieldoh.gov,medium,0,"City of Fairfield, OH; robots.txt disallows ClaudeBot/Claude-SearchBot from /calendar.aspx and the iCalendar module (AI-tool block)",2026-12-19
+mbaybrew.com,medium,0,"Brewery's own site (Maumee Bay Brewing, Toledo); robots.txt disallows ClaudeBot and other AI agents (AI-tool block)",2026-12-19
+richlandcarrousel.com,medium,0,"Richland Carrousel Park (Mansfield) Squarespace site; robots.txt blocks AI agents (AI-tool block)",2026-12-19
+visitbutlercounty.com,medium,0,"Butler County PA tourism (redirects to experiencebutler.com, already in review); copyright notice bars copying or reproduction in any form without prior written consent",2026-12-19
+wilmingtonquakers.com,medium,0,"SIDEARM athletics site (Wilmington College, OH); links SIDEARM terms of service: content intended for personal, noncommercial use",2026-12-19
