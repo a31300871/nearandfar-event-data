@@ -14677,3 +14677,8 @@ eriemetroparks.org,government,2026-12-19,,allows (only /wp-admin/ blocked),"Erie
 senecacountyparks.com,government,2026-12-19,,allows (only admin/search paths blocked),"Seneca County Park District (OH) site. No policy found.",daily finder
 hawkmountain.org,organizer,2026-12-19,,allows (no Disallow rules),"Hawk Mountain Sanctuary's own site (Kempton, PA). No terms page; footer only All rights reserved; No policy found.",daily finder
 berkslibraries.org,organizer,2026-12-19,,allows /events and listing pages (only Drupal core/admin/search blocked),"Berks County Public Libraries' own site. No policy found.",daily finder
+cranberrytownship.org,government,2026-12-20,https://www.cranberrytownship.org/site/copyright,"allows /calendar for all, including ClaudeBot (calendar iCal module blocked and not used)","Cranberry Township (Butler County, PA) government site. Copyright notice says only All rights reserved; nothing about scraping, automated collection or reuse of facts.",daily finder
+uniontownlib.org,organizer,2026-12-20,,allows,"Uniontown Public Library's own site (Uniontown, PA). No policy found on website reuse; only library borrowing policies.",daily finder
+renningers.net,organizer,2026-12-20,,allows,"Renninger's markets' own site (Kutztown and Adamstown, PA). No policy found.",daily finder
+numc.life,organizer,2026-12-20,,allows /current-events (standard Squarespace rules; same limits for AI agents),"Northridge United Methodist Church's own site (Springfield, OH). No policy found.",daily finder
+springfieldcovenant.org,organizer,2026-12-20,,allows,"Covenant Presbyterian Church's own site (Springfield, OH). No policy found.",daily finder

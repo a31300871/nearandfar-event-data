@@ -2566,3 +2566,10 @@ mbaybrew.com,medium,0,"Brewery's own site (Maumee Bay Brewing, Toledo); robots.t
 richlandcarrousel.com,medium,0,"Richland Carrousel Park (Mansfield) Squarespace site; robots.txt blocks AI agents (AI-tool block)",2026-12-19
 visitbutlercounty.com,medium,0,"Butler County PA tourism (redirects to experiencebutler.com, already in review); copyright notice bars copying or reproduction in any form without prior written consent",2026-12-19
 wilmingtonquakers.com,medium,0,"SIDEARM athletics site (Wilmington College, OH); links SIDEARM terms of service: content intended for personal, noncommercial use",2026-12-19
+butlercountychamber.com,medium,,"Butler County (PA) Chamber; robots.txt blocks ClaudeBot and anthropic-ai; no terms ban read",2026-12-20
+covpres.org,medium,,robots.txt blocks ClaudeBot; no terms ban read,2026-12-20
+whiskeyrebellionfestival.com,medium,,"Festival's own site (Washington, PA); policy bars reproducing or reformatting site information without written permission",2026-12-20
+yuengling.com,medium,,"Brewery's own site; terms bar copying, retransmitting or storing site content without written consent",2026-12-20
+blueknob.com,medium,,Could not read the site or its policies from our servers (HTTP 403),2026-12-20
+altoona.psu.edu,medium,,Could not read the site or its policies from our servers (HTTP 403),2026-12-20
+canonsburgboro.com,medium,,Could not read the site or its policies from our servers (HTTP 403),2026-12-20
