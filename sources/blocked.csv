@@ -1054,3 +1054,9 @@ tiffin-oh.whofi.com,high,robots.txt User-agent: * Disallow: / (library calendar 
 lima-main-oh.whofi.com,high,robots.txt User-agent: * Disallow: / (library calendar hosted by vendor whofi; Upper Sandusky / Tiffin-Seneca / Lima public libraries),2026-12-18,https://whofi.com/terms-and-conditions/
 lancastercountypa.gov,high,robots.txt disallows /Calendar.aspx and calendar/iCal paths for all crawlers,2026-12-18,
 constitutioncenter.org,high,"Terms forbid using any robot, spider or other automatic device to access the site, including for copying",2026-12-18,https://www.constitutioncenter.org/about/terms-of-use-and-privacy-policy
+backmountainlibrary.org,high,robots.txt disallows all crawlers; home page is a 122-byte stub,2026-12-21,
+columbiapa.librarycalendar.com,high,Columbia County (Bloomsburg) library calendar; robots.txt asks all other crawlers to stay off the event pages,2026-12-21,
+downtowncanton.com,high,"Terms say ""You may not reproduce, distribute, modify, or otherwise use any content from our website without prior written consent"" - same reason youngstownlive.com was blocked.",2026-12-21,https://www.downtowncanton.com/website-terms-conditions-for-online-payments/
+kentuckknob.com,high,"Terms prohibit using the site 'to spam, phish, pharm, pretext, spider, crawl, or scrape' and to 'reproduce, duplicate, copy' any portion",2026-12-21,https://kentuckknob.com/pages/terms-conditions
+northlandpl.librarycalendar.com,high,"robots.txt asks all other crawlers to stay off the whole calendar (LibraryMarket librarycalendar.com platform; same setup likely on mtlebanon., bethelpark., sewickley., southfayette. subdomains)",2026-12-21,
+fpconservatory.org,high,"Re-checked 2026-12-21: privacy page ""Restrictions on Use"" says no materials from the site ""may be copied, downloaded, transmitted, distributed or used in any other way, including for any commercial use"" (moved from allowed.csv)",2026-12-21,https://www.fpconservatory.org/privacy/

@@ -2573,3 +2573,40 @@ yuengling.com,medium,,"Brewery's own site; terms bar copying, retransmitting or 
 blueknob.com,medium,,Could not read the site or its policies from our servers (HTTP 403),2026-12-20
 altoona.psu.edu,medium,,Could not read the site or its policies from our servers (HTTP 403),2026-12-20
 canonsburgboro.com,medium,,Could not read the site or its policies from our servers (HTTP 403),2026-12-20
+athletics.walsh.edu,medium,,"SIDEARM athletics site linking SIDEARM terms (""personal, noncommercial use"") - same as other SIDEARM sites in review.csv.",2026-12-21
+bradfordchamber.com,medium,,Bradford Area Chamber; robots.txt blocks AI agents by name; not used,2026-12-21
+capitoltheatre.org,medium,,robots.txt blocks AI agents by name; not used,2026-12-21
+ccls.org,medium,,Could not read the site or its policies from our servers (events used from allowed ccls.libcal.com),2026-12-21
+covenantspringboro.com,medium,,No policy found; held for robots AI block,2026-12-21
+downtownnewark.com,medium,,"Terms authorize use of content ""solely for your personal, noncommercial use"" - personal non-commercial clause",2026-12-21
+downtownzanesville.com,medium,,"robots.txt could not be read; event listings come from a third-party widget (events.yodel.today), not the site itself",2026-12-21
+dutchwonderland.com,medium,,Could not read the site or its policies from our servers,2026-12-21
+elkskier.com,medium,,Terms and conditions exist but are loaded by a Termly script and could not be read from our servers,2026-12-21
+enjoymazza.com,medium,,"Terms grant a license to ""make personal use of this Site"" that ""does not include any resale or commercial use""; not used (mazzawines.com redirects here)",2026-12-21
+golovelive.com,medium,,No policy found; held for robots AI block,2026-12-21
+hofbrauhauscleveland.com,medium,,"Policy says site contents ""except for personal use where indicated, may not be copied, distributed, displayed, reproduced"" - personal-use restriction, so medium.",2026-12-21
+holytrinityoxford.org,medium,,No policy found; held for robots AI block,2026-12-21
+indianacountychamber.com,medium,,"Terms permit use ""for your personal, non-commercial use only"" and bar reproduction or distribution; not used",2026-12-21
+juniatasports.net,medium,,Could not read robots.txt or the site from our servers,2026-12-21
+kingsisland.com,medium,,"Six Flags terms limit use to 'personal, educational, noncommercial use only'",2026-12-21
+klaywines.com,medium,,Could not reach the site from our servers to read robots.txt or any policy,2026-12-21
+mtpennpreserve.org,medium,,Could not read the events pages from our servers,2026-12-21
+nemacolin.com,medium,,"Could not read: /legal and the site render only via JavaScript ('You need JavaScript enabled'), so the policy could not be checked",2026-12-21
+oxfordpresbychurch.org,medium,,No policy found; held for robots AI block,2026-12-21
+philadelphiawings.com,medium,,Not the team's site (parked domain); team site wingslax.com redirects to league site nll.com (not usable),2026-12-21
+philaymca.org,medium,,"Policies say content is for ""noncommercial personal use and for no other purpose""",2026-12-21
+presqueisledowns.com,medium,,"Legal page says ""You may not reproduce, republish, distribute ... any Site Content without our express written permission""; not used",2026-12-21
+rustyrailbrewing.com,medium,,robots.txt blocks AI agents by name; not used,2026-12-21
+schottensteincenter.com,medium,,"Policy page says ""All content is copyrighted by CAM ... This material may not be reproduced, displayed, modified or otherwise distributed"" - reuse restriction, so held for review",2026-12-21
+slyfoxbeer.com,medium,,"Policy allows copying ""solely for your own non-commercial use""",2026-12-21
+stjohnsboyertown.org,medium,,Robots blocks AI agents by name,2026-12-21
+strasburgrailroad.com,medium,,Robots blocks AI agents by name,2026-12-21
+sweetarrowlakepark.com,medium,,Sweet Arrow Lake County Park site could not be read from our servers,2026-12-21
+troegs.com,medium,,"Legal page says site information ""may not be reproduced, transmitted or distributed without"" permission (reuse restriction)",2026-12-21
+tylerarboretum.org,medium,,Could not read the site or its policies from our servers,2026-12-21
+ubcbeavercreek.com,medium,,No policy found; held for robots AI block,2026-12-21
+vintoncountytravel.com,medium,,robots.txt blocks AI agents by name; no terms ban checked further,2026-12-21
+visitcentralpa.org,medium,,"Policy page says ""No part of this site may be copied, reproduced"" and ""Commercial use ... without permission is prohibited""; restricts reuse, not used",2026-12-21
+visitpaamericana.com,medium,,Redirects to experienceberks.com whose robots blocks AI agents by name,2026-12-21
+wccbi.org,medium,,Warren County Chamber of Business & Industry; robots.txt blocks AI agents by name; not used,2026-12-21
+wcn.church,medium,,No policy found; held for robots AI block,2026-12-21
