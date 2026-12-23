@@ -50,6 +50,8 @@ of the list pauses that feed.
 - `source_domain` must be in `sources/allowed.csv`; the feed must be on that domain or Google Calendar, and
   robots.txt must allow it. `checked` the date it was checked.
 - Check: `node scripts/check-feeds.js`
+- `feeds/finder-log.csv` is the calendar finder's record of which states it has searched and when, one row per state per
+  run. The site does not read it.
 - `feeds/paused-government.csv` holds city and county calendars taken out on 2026-12-23 because they were mostly
   meetings. The site does not read it. To bring one back, score it first; if it now passes, move its row to `feeds.csv`.
 - Score a feed BEFORE adding it: `node scripts/score-feed.js <feed url> <zipcode> [--page <events page>]`.
