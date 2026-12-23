@@ -14738,3 +14738,4 @@ trinityreading.org,organizer,2026-12-21,,"allows (only /config, /search, /accoun
 victorybeer.com,organizer,2026-12-21,,allows (only /wp-admin blocked),No policy found on home page or common policy addresses (no events page found),daily finder
 vineyardcincinnati.com,organizer,2026-12-21,,allows (robots has only a sitemap line),"No policy found on the home page, event page or common policy addresses",daily finder
 yardsbrewing.com,organizer,2026-12-21,,allows (Shopify cart/checkout/account paths blocked),No policy found on home page or common policy addresses (no events page found),daily finder
+wilmingtonohio.gov,government,2026-12-22,,"allows (only site search, pager and some listing pages blocked; ClaudeBot/Claude-User/anthropic-ai not named)","City of Wilmington, Ohio official site. No policy found on the home page, meetings pages, sitemap or common policy addresses (/terms, /terms-of-use, /legal, /privacy-policy all 404).",daily finder
