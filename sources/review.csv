@@ -2610,3 +2610,16 @@ visitcentralpa.org,medium,,"Policy page says ""No part of this site may be copie
 visitpaamericana.com,medium,,Redirects to experienceberks.com whose robots blocks AI agents by name,2026-12-21
 wccbi.org,medium,,Warren County Chamber of Business & Industry; robots.txt blocks AI agents by name; not used,2026-12-21
 wcn.church,medium,,No policy found; held for robots AI block,2026-12-21
+traversecity.com,medium,,"Traverse City Tourism; robots.txt allows, but the site returns 403 to our requests so its policies could not be read",2026-12-23
+visitlex.com,medium,,"VisitLEX (Lexington KY visitors bureau); site returns 403 to our requests, policies could not be read",2026-12-23
+visitbgky.com,medium,,"Visit Bowling Green KY; site returns 403 to our requests, policies could not be read",2026-12-23
+experiencegr.com,medium,,"Experience Grand Rapids; site returns 403 to our requests, policies could not be read",2026-12-23
+michigan.org,medium,,"Pure Michigan; robots.txt and pages return 403 to our requests, policies could not be read",2026-12-23
+visitevansville.com,medium,,"Visit Evansville; robots.txt and pages return 403 to our requests, policies could not be read",2026-12-23
+browncounty.com,medium,,"Brown County IN CVB; robots.txt allows but pages return 403 to our requests, policies could not be read",2026-12-23
+easleywinery.com,medium,,Easley Winery (Indianapolis); robots.txt names ClaudeBot/anthropic-ai and other AI agents; no terms ban found; not used,2026-12-23
+swmichigan.org,medium,,"Southwest Michigan Tourist Council; terms limit content to ""personal, non-commercial use or internal business purpose""",2026-12-23
+kalamazoomuseum.org,medium,,"Kalamazoo Valley Museum; robots.txt disallows ClaudeBot, Claude-Web and anthropic-ai; not used",2026-12-23
+michigantechhuskies.com,medium,,"Michigan Tech athletics (Sidearm); linked Sidearm terms say content is ""for your personal, noncommercial use""",2026-12-23
+nmuwildcats.com,medium,,"Northern Michigan athletics (Sidearm); linked Sidearm terms say content is ""for your personal, noncommercial use""",2026-12-23
+wkusports.com,medium,,"WKU athletics on the Sidearm platform, whose terms say content is ""for your personal, noncommercial use""; home page could not be read",2026-12-23
