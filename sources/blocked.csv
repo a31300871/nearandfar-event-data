@@ -1063,3 +1063,7 @@ fpconservatory.org,high,"Re-checked 2026-12-21: privacy page ""Restrictions on U
 wilmingtonpl.librarycalendar.com,high,"Wilmington Public Library of Clinton County (OH) calendar; robots.txt asks all crawlers except named search engines to stay off (User-agent: * Disallow: /)",2026-12-22,
 wccchamber.com,high,"Wilmington-Clinton County (OH) Chamber of Commerce; terms ban using the site to ""spider, crawl, or scrape"" and limit content to personal use",2026-12-22,https://www.wccchamber.com/terms-and-conditions
 foundersbrewing.com,high,"Founders Brewing terms of use: ""you will not use any robot, spider, other automatic device, or manual process to monitor or copy our web pages""; content for ""personal, non-commercial use""",2026-12-23,https://foundersbrewing.com/terms-of-use/
+touroldham.com,high,robots.txt disallows the calendar feed (ical) for all crawlers and blocks AI tools,2026-12-23,
+visitwoodford.com,high,robots.txt disallows the calendar feed (ical) for all crawlers,2026-12-23,
+danvillekentucky.com,high,robots.txt disallows the calendar feed (ical) for all crawlers,2026-12-23,
+whiteriverstatepark.org,high,robots.txt disallows the calendar feed (any address with a query) for all crawlers,2026-12-23,
