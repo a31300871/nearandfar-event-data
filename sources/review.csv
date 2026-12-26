@@ -2638,3 +2638,5 @@ visitmountaineercountry.com,medium,0,Could not read the site or its policies fro
 oldsacramento.com,medium,0,Could not read the site or its policies from our servers (Cloudflare challenge); robots.txt disallows event list/month views,2026-12-24
 santacruz.org,medium,0,Could not read the site or its policies from our servers (403); robots.txt disallows query and venue pages,2026-12-24
 visitfredericksburgtx.com,medium,0,"Policy limits use to personal, non-commercial (privacy-policy page)",2026-12-24
+decaturcvb.com,medium,0,robots.txt disallows ClaudeBot and anthropic-ai on the events pages; no terms ban found,2026-12-25
+heartwoodsoundstage.com,medium,0,Terms limit use to personal use and say not to republish material (organizer's own venue site),2026-12-25
