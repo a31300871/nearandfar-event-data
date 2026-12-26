@@ -3,3 +3,7 @@ date,state,calendars_scored,feeds_added,notes
 2026-12-23,IN,16,0,hit the web call limit - one permission request queued
 2026-12-23,KY,11,1,hit the web call limit - one permission request queued
 2026-12-23,WV,9,1,hit the web call limit - few iCal feeds
+2026-12-25,CA,11,0,hit the web call limit - one permission request queued
+2026-12-25,TX,10,0,hit the web call limit - many sites have no iCal feed
+2026-12-25,FL,6,2,hit the web call limit - one permission request queued
+2026-12-25,NY,4,2,hit the web call limit - few calendars reached

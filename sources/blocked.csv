@@ -1067,3 +1067,5 @@ touroldham.com,high,robots.txt disallows the calendar feed (ical) for all crawle
 visitwoodford.com,high,robots.txt disallows the calendar feed (ical) for all crawlers,2026-12-23,
 danvillekentucky.com,high,robots.txt disallows the calendar feed (ical) for all crawlers,2026-12-23,
 whiteriverstatepark.org,high,robots.txt disallows the calendar feed (any address with a query) for all crawlers,2026-12-23,
+artsgarage.org,high,robots.txt disallows the calendar feed (?ical=1) for all crawlers; permission request queued,2026-12-25,
+lancastervillageny.gov,high,robots.txt disallows the calendar feed (?ical=) for all crawlers,2026-12-25,
