@@ -1078,3 +1078,4 @@ aomtheatre.com,high,"Terms ban data mining, data harvesting and data extracting"
 bso.org,high,"Terms ban accessing the services by automated means (scripts, web crawlers, scraping, data extraction)",2026-12-28,https://www.bso.org/terms-of-use
 gatlinburgskypark.com,high,"terms-of-sale bans scraping, crawling, automated data extraction and AI use",2026-12-28,https://www.gatlinburgskypark.com/terms-of-sale
 graceland.com,high,"terms prohibit using a robot, spider or automated device to monitor or copy the site; robots.txt also blocks ClaudeBot",2026-12-28,https://www.graceland.com/terms--conditions
+arcadalive.com,high,robots.txt disallows the calendar feed for all crawlers (Disallow: *ical=),2026-12-28,https://www.arcadalive.com/terms-conditions/

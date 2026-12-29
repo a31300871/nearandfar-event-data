@@ -2689,3 +2689,6 @@ imaginationstage.org,medium,0,Could not read site or policies (403),2026-12-28
 charlescountymd.gov,medium,0,Could not read site or policies (403),2026-12-28
 somersethistoricalcenter.org,medium,0,"Site notice limits downloading/storing materials to personal use only (no scraping ban); robots.txt allows",2026-12-28
 memphistravel.com,medium,0,"Policies page (/policies) returned 403, so its terms could not be read",2026-12-28
+visitpittsboro.com,medium,22,Home and events pages return a bot check so its policies could not be read from our servers,2026-12-28
+renaultwinery.com,medium,0,Site returns a bot check so its pages and policies could not be read from our servers,2026-12-28
+artsandscience.org,medium,21,robots.txt blocks AI tools (ClaudeBot and anthropic-ai); terms not reviewed,2026-12-28
