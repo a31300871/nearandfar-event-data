@@ -2659,3 +2659,33 @@ virginiawine.org,medium,,Could not read the site or its policies from our server
 mesaaz.gov,medium,,"City site; content under Creative Commons Attribution-NonCommercial-ShareAlike and downloads for personal, non-commercial use",2026-12-27
 glendaleaz.gov,medium,,City copyright policy: no copying or redistribution of site content without written permission,2026-12-27
 experienceglendaleaz.com,medium,,City of Glendale tourism site; the city's copyright policy (no copying or redistribution without written permission) covers all Glendale websites,2026-12-27
+mass.gov,medium,0,"Site returns 403 to our fetcher (robots.txt, policies and pages unreadable)",2026-12-28
+firstnightboston.org,medium,0,"robots.txt blocks ClaudeBot and anthropic-ai; Cloudflare 403, policies unreadable",2026-12-28
+capecodchamber.org,medium,0,"Terms: content may not be used for any commercial purpose without written consent",2026-12-28
+concordmuseum.org,medium,0,"Terms limit use to personal, non-commercial, educational use",2026-12-28
+plimoth.org,medium,0,"Terms limit web content to non-commercial, educational and personal use with permission",2026-12-28
+grotonhill.org,medium,0,"Site terms: no commercial use of content without a license",2026-12-28
+railershc.com,medium,0,"Terms prohibit reproducing or republishing any site material (ECHL Properties)",2026-12-28
+clarkart.edu,medium,0,"Site returns 402 to our fetcher; policies unreadable",2026-12-28
+nrm.org,medium,0,"Site returns 403 to our fetcher; policies unreadable",2026-12-28
+berklee.edu,medium,0,"Terms limit content to personal and non-commercial purposes",2026-12-28
+stonehillskyhawks.com,medium,0,"Sidearm-hosted athletics site; Sidearm terms (same as corsairathletics/umassathletics/goriverhawks) limit content to personal, noncommercial use",2026-12-28
+corsairathletics.com,medium,0,"Terms: content for personal, noncommercial use only",2026-12-28
+umassathletics.com,medium,0,"Terms: content for personal, noncommercial use only",2026-12-28
+goriverhawks.com,medium,0,"Terms: content for personal, noncommercial use only",2026-12-28
+seerockcity.com,medium,0,"Policy limits download to non-commercial, personal use",2026-12-28
+orpheum-memphis.com,medium,0,"Terms limit use to personal, non-commercial home use",2026-12-28
+zooknoxville.org,medium,0,"Terms: content for personal, non-commercial use only",2026-12-28
+memphiszoo.org,medium,0,"robots.txt blocks ClaudeBot/anthropic-ai; site returned 403 so terms unreadable",2026-12-28
+dollywood.com,medium,0,"Could not read site or policies (403 on every page)",2026-12-28
+knoxvilletn.gov,medium,0,"Could not read site (Cloudflare 403 block)",2026-12-28
+ttusports.com,medium,0,"Terms hosted on sidearmsports.com returned 403; could not read (similar Sidearm sites already in review as personal/non-commercial)",2026-12-28
+oceancitymd.gov,medium,0,robots.txt disallows ClaudeBot and anthropic-ai; no terms ban found,2026-12-28
+visitfrederick.org,medium,0,"Terms say any use of site content requires permission from Visit Frederick",2026-12-28
+mdmountainside.com,medium,0,"Allegany County Tourism copyright statement reserves right to disallow content use; permission needed to use content",2026-12-28
+visithagerstown.com,medium,0,Could not read site (all pages return 404 to our client),2026-12-28
+strathmore.org,medium,0,Could not read site or policies (403),2026-12-28
+imaginationstage.org,medium,0,Could not read site or policies (403),2026-12-28
+charlescountymd.gov,medium,0,Could not read site or policies (403),2026-12-28
+somersethistoricalcenter.org,medium,0,"Site notice limits downloading/storing materials to personal use only (no scraping ban); robots.txt allows",2026-12-28
+memphistravel.com,medium,0,"Policies page (/policies) returned 403, so its terms could not be read",2026-12-28
