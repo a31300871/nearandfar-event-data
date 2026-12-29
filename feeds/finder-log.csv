@@ -11,3 +11,7 @@ date,state,calendars_scored,feeds_added,notes
 2026-12-28,GA,6,1,hit the web call limit - several calendars empty in winter
 2026-12-28,NC,7,2,hit the web call limit - one permission request queued
 2026-12-28,NJ,6,1,hit the web call limit - many winery sites have no iCal feed
+2026-12-28,VA,13,3,owner-requested 200 calendar check
+2026-12-28,WA,6,0,owner-requested check - Spokane permission request queued
+2026-12-28,AZ,4,0,owner-requested check - few iCal feeds found
+2026-12-28,MA,9,3,owner-requested check - one permission request queued
