@@ -2695,3 +2695,13 @@ artsandscience.org,medium,21,robots.txt blocks AI tools (ClaudeBot and anthropic
 downtownspokane.org,medium,24,Privacy page says reproduction is prohibited other than per the copyright notice; terms page is an unfinished placeholder,2026-12-28
 downtowncs.com,medium,23,Terms page loads from an outside service and could not be read from our servers,2026-12-28
 thinkiowacity.com,medium,21,robots.txt asks crawlers not to use calendar export links (Disallow: /*ical=) although it allows the calendar page,2026-12-28
+travelwisconsin.com,medium,0,"State tourism site; terms say material is 'for the noncommercial use of the general public' and other use needs permission",2026-12-29
+visitcolumbiamo.com,medium,0,"Visitors bureau terms: materials 'for informational purposes and personal use only'",2026-12-29
+stjomo.com,medium,0,"Visitors bureau: users may view or print 'for travel planning or personal use'",2026-12-29
+visitestespark.com,medium,0,"Visitors bureau terms: site and content 'solely for your personal, non-commercial use'",2026-12-29
+visitgolden.com,medium,0,"Visitors bureau: 'strictly for your personal and non-commercial use'",2026-12-29
+visitkenosha.com,medium,0,"Visitors bureau terms: site 'available only for your personal use'; no redistribution for commercial purposes",2026-12-29
+wisdells.com,medium,0,"Visitors bureau terms: 'No material may be copied, reproduced, republished...' except one download for personal use",2026-12-29
+explorebranson.com,medium,0,"Chamber/CVB privacy page says use of the site's content 'is strictly prohibited' (scope unclear)",2026-12-29
+visitstcharles.com,medium,0,"Content policy (stcalliance.org) limits use to 'personal, non-commercial use'; robots.txt missing",2026-12-29
+fdl.com,medium,0,Could not read the site or its policies from our servers (home page returned 403),2026-12-29
