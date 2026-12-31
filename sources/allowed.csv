@@ -14856,3 +14856,32 @@ visitcapegirardeau.com,tourism,2026-12-29,,allows (User-agent * with no event-pa
 visitjeffersoncity.com,tourism,2026-12-29,,allows (User-agent * with no event-page rules),No policy found on home page or usual addresses.,event finder
 visithannibal.com,tourism,2026-12-29,https://www.visithannibal.com/terms-of-use,allows (User-agent * with no event-page rules),Terms page is a privacy/data notice; nothing about scraping or reuse.,event finder
 visitgreeley.org,tourism,2026-12-29,,allows (robots.txt has no rules),No policy found on home page or usual addresses.,event finder
+bentpaddlebrewing.com,organizer,2026-12-30,,allows,Brewery’s own site. No terms of use found (privacy policy only); nothing restricting reuse.,event finder
+explorealex.com,tourism,2026-12-30,https://explorealex.com/terms-of-service/,allows,"Explore Alexandria visitors site. Terms are standard WordPress.com boilerplate; nothing on scraping, automated collection or reuse of event facts.",event finder
+castledangerbrewery.com,organizer,2026-12-30,,allows,Brewery’s own site. No terms of use found (privacy policy only).,event finder
+littlethistlebeer.com,organizer,2026-12-30,,allows,Brewery’s own site. No terms of use found.,event finder
+visitbemidji.com,tourism,2026-12-30,https://www.visitbemidji.com/terms-and-conditions/,allows,"Visit Bemidji tourism bureau. Terms page found; nothing on scraping, automated collection or reuse.",event finder
+watermarkartcenter.org,organizer,2026-12-30,,allows,Art center’s own site. No terms of use found.,event finder
+paramountarts.org,organizer,2026-12-30,,allows,Venue’s own site. No terms of use found (privacy policy only).,event finder
+reifcenter.org,organizer,2026-12-30,,allows,Venue’s own site. No terms of use found.,event finder
+lanesboroarts.org,organizer,2026-12-30,https://lanesboroarts.org/terms/,allows,Arts organization’s own site. Terms page has no restrictions on reuse or automated access.,event finder
+visitgrandrapids.com,tourism,2026-12-30,,allows,Visit Grand Rapids (MN) tourism bureau. No terms of use found (privacy policy only).,event finder
+grandmaraisartcolony.org,organizer,2026-12-30,https://grandmaraisartcolony.org/terms-conditions/,allows,Art colony’s own site. Terms cover class registration and marketing email; nothing on reuse or scraping.,event finder
+charlestonpourhouse.com,organizer,2026-12-30,,allows,Venue’s own site. No terms of use found.,event finder
+musicfarm.com,organizer,2026-12-30,,allows,Venue’s own site. No terms of use found (privacy policy on operator’s site only).,event finder
+charlestonmusichall.com,organizer,2026-12-30,,allows,Venue’s own site. No terms of use found (privacy policy on operator’s site only).,event finder
+peacecenter.org,organizer,2026-12-30,,allows,Venue’s own site. No terms of use found.,event finder
+greenvillesymphony.org,organizer,2026-12-30,,allows,Orchestra’s own site. No terms of use found.,event finder
+artshhi.com,organizer,2026-12-30,,allows,Arts Center of Coastal Carolina’s own site. No terms of use found.,event finder
+visitmyrtlebeach.com,tourism,2026-12-30,,allows,"Myrtle Beach Area CVB. No terms of use found on home page, event page or usual addresses.",event finder
+scphilharmonic.com,organizer,2026-12-30,,no robots.txt (allows all),Orchestra’s own site. No terms of use found.,event finder
+rjrockers.com,organizer,2026-12-30,,allows,Brewery’s own site. No terms of use found.,event finder
+broadwayatthebeach.com,organizer,2026-12-30,,allows,Entertainment complex’s own events site. No terms of use found.,event finder
+scmuseum.org,organizer,2026-12-30,,allows,South Carolina State Museum’s own site. No terms of use found.,event finder
+visitdothan.com,tourism,2026-12-30,,allows,Visit Dothan CVB. No terms of use found.,event finder
+greatergadsden.com,tourism,2026-12-30,,allows,Etowah County Tourism Board. No terms of use found.,event finder
+saturnbirmingham.com,organizer,2026-12-30,,allows,Venue’s own site. No terms of use found.,event finder
+stovehouse.com,organizer,2026-12-30,,allows,Venue’s own site. No terms of use found.,event finder
+lowemill.art,organizer,2026-12-30,,allows,Lowe Mill arts center’s own site. No terms of use found.,event finder
+alabamatheatre.com,organizer,2026-12-30,,allows,Venue’s own site. No terms of use found.,event finder
+mpaconline.org,organizer,2026-12-30,,allows,Montgomery Performing Arts Centre’s own site. No terms of use found.,event finder
