@@ -1082,3 +1082,4 @@ arcadalive.com,high,robots.txt disallows the calendar feed for all crawlers (Dis
 revolutionaryvalley.org,high,robots.txt disallows the calendar feed for all crawlers (Disallow: /events/?ical=),2026-12-28,https://revolutionaryvalley.org/privacy-policy/
 experiencecolumbiasc.com,high,"Terms ban harvesting/scraping and limit use to personal, non-commercial purposes",2026-12-30,https://www.experiencecolumbiasc.com/terms-of-use/
 gamecocksonline.com,high,"Terms ban data mining, robots and scraping; personal noncommercial use only",2026-12-30,https://wmt.digital/terms
+storytellingcenter.net,high,robots.txt disallows ?ical= and the events list/month/day pages for all crawlers,2026-12-30,
