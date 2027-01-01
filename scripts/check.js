@@ -5,7 +5,7 @@ const fs = require('fs');
 const zipcodes = require('zipcodes');
 const { parseCSV } = require('./csv.js');
 const { sourceProblem } = require('./sources.js');
-const CATS = ['sports','government','church','community','music','arts','fair','food','classes','kids','fitness','tv','online','other'];
+const CATS = ['outdoors','sports','government','church','community','music','arts','fair','food','classes','kids','fitness','tv','online','other'];
 const HEAD = ['name','location','date','time','price','contact','category','zipcode','event_website','description'];
 const [file, want] = process.argv.slice(2);
 if (!file) { console.error('usage: check.js <file.csv> [STATE]'); process.exit(2); }

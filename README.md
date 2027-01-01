@@ -22,7 +22,7 @@ the removal-request log are in `sources/`.
    - `date` YYYY-MM-DD, today or later. `time` like `7:00 PM` or `TBD`.
    - `price` exactly `Free` when free, a price like `$10` when shown, otherwise `See website`.
    - `contact` a public phone or email for the event, or `-`.
-   - `category` one of: sports, government, church, community, music, arts, fair, food, classes, kids, fitness, tv, online, other
+   - `category` one of: outdoors (hunting, fishing, archery, gun shows, sportsman shows, wild game suppers, hunter education; not hikes or birding), sports, government, church, community, music, arts, fair, food, classes, kids, fitness, tv, online, other
      (`music` is live music: concerts, bands, recitals, open mics. Theatre, film, museums and galleries are `arts`.)
    - `zipcode` the venue's 5-digit ZIP. `event_website` the page the event came from (https://…). Required, and
      the site must be in `sources/allowed.csv`. **Read `sources/README.md` before using any new site.**

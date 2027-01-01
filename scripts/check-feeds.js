@@ -7,7 +7,7 @@ const { parseCSV } = require('./csv.js');
 const { sourceProblem } = require('./sources.js');
 const file = path.join(__dirname, '..', 'feeds', 'feeds.csv');
 const HEAD = ['url', 'page', 'name', 'zipcode', 'location', 'category', 'source_domain', 'checked'];
-const CATS = ['', 'sports', 'government', 'church', 'community', 'music', 'arts', 'fair', 'food', 'classes', 'kids', 'fitness', 'tv', 'online', 'other'];
+const CATS = ['', 'outdoors', 'sports', 'government', 'church', 'community', 'music', 'arts', 'fair', 'food', 'classes', 'kids', 'fitness', 'tv', 'online', 'other'];
 const text = fs.readFileSync(file, 'utf8');
 const probs = [];
 if (text.split(/\r?\n/)[0].trim() !== HEAD.join(',')) probs.push('header must be exactly: ' + HEAD.join(','));
