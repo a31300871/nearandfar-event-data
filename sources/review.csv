@@ -2722,3 +2722,31 @@ charlestoncvb.com,medium,0,Could not read the site or its policies from our serv
 explorecharleston.com,medium,0,Could not read the site or its policies from our servers (403).,2026-12-30
 downtownfranklintn.com,medium,28,robots.txt blocks AI tools (ClaudeBot) from the calendar feed; no terms link found on the home page,2026-12-30
 minocqua.org,medium,0,robots.txt blocks AI tools (ClaudeBot) from the whole site,2026-12-30
+greatraftbrewing.com,medium,0,robots.txt blocks AI bots incl. ClaudeBot/anthropic-ai (Squarespace AI list) but not all crawlers,2026-12-31
+robinsonfilmcenter.org,medium,0,robots.txt blocks AI bots incl. ClaudeBot/anthropic-ai but not all crawlers,2026-12-31
+manshiptheatre.org,medium,0,robots.txt blocks AI bots incl. ClaudeBot/anthropic-ai but not all crawlers,2026-12-31
+shrevearts.org,medium,0,robots.txt blocks AI bots incl. ClaudeBot/anthropic-ai; site AI policy against scraping artwork,2026-12-31
+landryvineyards.com,medium,0,robots.txt blocks ClaudeBot/anthropic-ai/Claude-Web but not all crawlers,2026-12-31
+geauxcolonels.com,medium,0,"Site terms (SIDEARM) limit use to personal, noncommercial; same basis as tulanegreenwave.com/lionsports.net review rows",2026-12-31
+wowhall.org,medium,0,"robots.txt blocks ClaudeBot, anthropic-ai, GPTBot and other AI bots (allows all others)",2026-12-31
+thereser.org,medium,0,"Terms say site services are for personal use only and forbid linking without written consent",2026-12-31
+oregontechowls.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit content to personal, noncommercial use",2026-12-31
+souraiders.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit content to personal, noncommercial use",2026-12-31
+goviks.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit content to personal, noncommercial use",2026-12-31
+golinfieldwildcats.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit content to personal, noncommercial use",2026-12-31
+eousports.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit content to personal, noncommercial use",2026-12-31
+wouwolves.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit content to personal, noncommercial use",2026-12-31
+gfubruins.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit content to personal, noncommercial use",2026-12-31
+goboxers.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit content to personal, noncommercial use",2026-12-31
+corbanwarriors.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit content to personal, noncommercial use",2026-12-31
+oregoncabaret.com,medium,0,robots.txt disallows ClaudeBot (AI block) but not all crawlers,2026-12-31
+camelottheatre.org,medium,0,"robots.txt uses an AI block list covering Claude/Anthropic, not all crawlers",2026-12-31
+visitlagrande.com,medium,0,robots.txt disallows ClaudeBot but not all crawlers,2026-12-31
+travelashland.com,medium,0,robots.txt disallows ClaudeBot but not all crawlers,2026-12-31
+visitcentraloregon.com,medium,0,Cloudflare blocks automated access; pages and policies unreadable,2026-12-31
+chickasawcountry.com,medium,0,"Terms grant only a personal, non-commercial transitory viewing license and bar public display",2026-12-31
+chickasaw.net,medium,0,"Terms say the service is for informational use and not for commercial use",2026-12-31
+chickasawculturalcenter.com,medium,0,"Terms limit use to personal, noncommercial use",2026-12-31
+cameronaggies.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit use to personal, noncommercial use",2026-12-31
+ecutigers.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit use to personal, noncommercial use",2026-12-31
+obubison.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit use to personal, noncommercial use",2026-12-31
