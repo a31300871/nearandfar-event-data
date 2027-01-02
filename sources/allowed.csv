@@ -14946,3 +14946,21 @@ goddardcenter.org,organizer,2026-12-31,,allows (standard Squarespace rules; AI b
 nwok-pipm.org,organizer,2026-12-31,,allows (standard Squarespace rules; AI bots get same path rules as *),Plains Indians & Pioneers Museum (Woodward). No policy found,event finder
 deanecenter.com,organizer,2026-12-31,,"allows (only ?lightbox= URLs and PetalBot blocked; ClaudeBot/Claude-User not named)","Deane Center for the Performing Arts (Wellsboro PA) own Wix site; no terms or policy page linked on home page; nothing against reuse or automated collection",event finder
 laurelarts.org,organizer,2026-12-31,,"allows (only WooCommerce upload paths, add-to-cart URLs and /wp-admin/ blocked)","Laurel Arts (Somerset PA) own site; no terms or policy page linked on home page; nothing against reuse or automated collection",event finder
+discoverperrycounty.com,tourism,2027-01-01,https://discoverperrycounty.com/privacy-policy/,allows,"Perry County tourism site (Perry County Commissioners); robots.txt allows all except /wp-json/ and search; privacy policy only, no terms page (/terms, /terms-of-use, /legal 404); nothing restricting reuse",event finder
+athenacinema.com,organizer,2027-01-01,,allows,"No policy found (home page, event pages, /terms, /terms-of-use, /privacy-policy, /legal all 404 or absent); robots.txt only disallows /wp-admin/",event finder
+ctaudubon.org,organizer,2027-01-01,https://ctaudubon.org/about/privacy-policy/,allows,Privacy policy read; nothing against automated collection or reuse of event facts,event finder
+whitememorialcc.org,organizer,2027-01-01,,allows,No policy found,event finder
+hopkinsvineyard.com,organizer,2027-01-01,,allows (User-agent: * crawl-delay 60 only),No policy found,event finder
+tworoadsbrewing.com,organizer,2027-01-01,https://tworoadsbrewing.com/terms-conditions/,allows,Terms read (photo consent and copyright line only); nothing against automated collection or reuse of event facts,event finder
+stamfordmuseum.org,organizer,2027-01-01,,allows (only tribe query parameters disallowed),No policy found,event finder
+ctrivermuseum.org,organizer,2027-01-01,,allows (User-agent: * crawl-delay 3 only),No policy found,event finder
+ctvisit.com,tourism,2027-01-01,https://ctvisit.com/privacy-policy,allows,Privacy policy read; nothing against automated collection or reuse of event facts,event finder
+thestateroom.com,organizer,2027-01-01,,no robots.txt,"No policy found (robots.txt 404; /privacy linked in footer returns 404; no terms page)",event finder
+snowbasin.com,organizer,2027-01-01,https://www.snowbasin.com/about/legal,allows,Policy read (privacy/legal page); nothing against automated collection or reuse of event facts,event finder
+kimballartcenter.org,organizer,2027-01-01,https://kimballartcenter.org/privacy-policy/,allows,Policy read; nothing against automated collection or reuse of event facts,event finder
+panguitchutah.gov,government,2027-01-01,,allows,"No policy found on the home page, event page or common policy addresses",event finder
+traveliowa.com,tourism,2027-01-01,https://www.traveliowa.com/privacy-policy/,allows,"State tourism office calendar; privacy policy has only a general copyright notice, nothing against automated collection or reuse of event facts",event finder
+keokukiowatourism.org,tourism,2027-01-01,,allows,No policy found,event finder
+desmoinescounty.iowa.gov,government,2027-01-01,,no robots.txt,No policy found,event finder
+millstreambrewing.com,organizer,2027-01-01,,allows,No policy found,event finder
+hawkeyesports.com,organizer,2027-01-01,,allows,"No policy found; robots.txt explicitly allows ClaudeBot, anthropic-ai and all agents",event finder

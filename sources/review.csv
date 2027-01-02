@@ -2750,3 +2750,26 @@ chickasawculturalcenter.com,medium,0,"Terms limit use to personal, noncommercial
 cameronaggies.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit use to personal, noncommercial use",2026-12-31
 ecutigers.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit use to personal, noncommercial use",2026-12-31
 obubison.com,medium,0,"SIDEARM athletics site; its linked SIDEARM terms limit use to personal, noncommercial use",2026-12-31
+artgallery.yale.edu,medium,151,robots.txt blocks AI tools (Claude-User/ClaudeBot/anthropic-ai Disallow: /); no terms ban found,2027-01-01
+roaringbrook.org,medium,0,robots.txt blocks AI tools (ClaudeBot Disallow: /); no terms ban found,2027-01-01
+stonycreekbeer.com,medium,0,robots.txt blocks AI tools (ClaudeBot/anthropic-ai); terms not checked,2027-01-01
+saltwaterfarmvineyard.com,medium,0,robots.txt blocks AI tools (ClaudeBot/anthropic-ai); terms not checked,2027-01-01
+gobobcats.com,medium,0,Could not read the site or its policies from our servers (bot wall returns a Loading page),2027-01-01
+sacredheartpioneers.com,medium,0,Could not read the site or its policies from our servers (Incapsula block),2027-01-01
+parkcityshows.com,medium,1,"Egyptian Theatre Park City (egyptiantheatrecompany.org redirects here); robots.txt disallows ClaudeBot, anthropic-ai, GPTBot and many AI/crawler agents",2027-01-01
+egyptiantheatrecompany.org,medium,1,"Redirects to parkcityshows.com, whose robots.txt blocks ClaudeBot/anthropic-ai",2027-01-01
+utahsymphony.org,medium,1,"Terms of use: downloading content is for personal, non-commercial reference only; no reproduction without permission",2027-01-01
+events.greaterzion.com,medium,1,"Washington County tourism event calendar (NowPlayingUtah powered); robots.txt disallows ClaudeBot, anthropic-ai, Claude-Web and other AI bots",2027-01-01
+epicbrewing.com,medium,1,"robots.txt groups anthropic-ai, ClaudeBot and other AI bots (blocked)",2027-01-01
+weberstatesports.com,medium,1,"SIDEARM site; footer links sidearmsports.com/terms-of-service (personal, noncommercial use)",2027-01-01
+utahtechtrailblazers.com,medium,1,"SIDEARM site; footer links sidearmsports.com/terms-of-service (personal, noncommercial use)",2027-01-01
+utahutes.com,medium,1,"Incapsula bot wall; could not read home page or terms",2027-01-01
+utahstateaggies.com,medium,1,"Incapsula bot wall on robots.txt; could not read robots or terms",2027-01-01
+tuacahn.org,medium,1,"Cloudflare challenge; could not read robots.txt or terms",2027-01-01
+hct.org,medium,1,"Cloudflare challenge (Hale Centre Theatre); could not read robots.txt or terms",2027-01-01
+iowastatefairgrounds.org,medium,0,"Same organization/terms as iowastatefair.org/legal: only a limited personal license to use site materials",2027-01-01
+hawkeyedowns.org,medium,0,"robots.txt (Squarespace) blocks ClaudeBot, anthropic-ai and other AI agents",2027-01-01
+cyclones.com,medium,0,"Could not read robots.txt or pages (Incapsula bot block)",2027-01-01
+unipanthers.com,medium,0,"Could not read robots.txt or pages (Incapsula bot block)",2027-01-01
+visitquadcities.com,medium,0,"Cloudflare challenge; could not read pages or terms",2027-01-01
+members.clearlakeiowa.com,medium,0,"Cloudflare challenge on calendar; could not read",2027-01-01

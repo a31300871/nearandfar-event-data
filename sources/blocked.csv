@@ -1083,3 +1083,6 @@ revolutionaryvalley.org,high,robots.txt disallows the calendar feed for all craw
 experiencecolumbiasc.com,high,"Terms ban harvesting/scraping and limit use to personal, non-commercial purposes",2026-12-30,https://www.experiencecolumbiasc.com/terms-of-use/
 gamecocksonline.com,high,"Terms ban data mining, robots and scraping; personal noncommercial use only",2026-12-30,https://wmt.digital/terms
 storytellingcenter.net,high,robots.txt disallows ?ical= and the events list/month/day pages for all crawlers,2026-12-30,
+perrycounty.librarycalendar.com,high,"Perry County District Library calendar; robots.txt asks all crawlers except named search engines to stay off (User-agent: * Disallow: /)",2027-01-01,
+fairfieldtheatre.org,high,"Terms forbid reproducing site content except personal noncommercial use and say files may not be used to construct any kind of database",2027-01-01,https://www.fairfieldtheatre.org/terms-and-conditions-mbrx
+events.yale.edu,high,robots.txt disallows all crawlers (User-agent: * Disallow: /),2027-01-01,
