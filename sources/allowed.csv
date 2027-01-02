@@ -14963,3 +14963,4 @@ keokukiowatourism.org,tourism,2027-01-01,,allows,No policy found,event finder
 desmoinescounty.iowa.gov,government,2027-01-01,,no robots.txt,No policy found,event finder
 millstreambrewing.com,organizer,2027-01-01,,allows,No policy found,event finder
 hawkeyesports.com,organizer,2027-01-01,,allows,"No policy found; robots.txt explicitly allows ClaudeBot, anthropic-ai and all agents",event finder
+landmarkcenter.org,organizer,2027-01-01,https://www.landmarkcenter.org/privacy-policy/,allows (only /wp-admin blocked),"Venue's own site. Privacy policy only, nothing on reuse or automated collection; no terms page on the home page, events page, sitemap or usual addresses.",calendar finder

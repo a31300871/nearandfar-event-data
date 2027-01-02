@@ -19,3 +19,5 @@ date,state,calendars_scored,feeds_added,notes
 2026-12-30,MD,7,2,hit the web call limit - both feeds are Annapolis
 2026-12-30,MO,8,0,hit the web call limit - no usable iCal feeds found
 2026-12-30,WI,6,1,hit the web call limit - many sites have no iCal feed
+2027-01-01,CO,12,0,hit the web call limit - two permission requests queued (Basalt and Colorado Springs)
+2027-01-01,MN,17,4,hit the web call limit - many calendars too thin in winter
