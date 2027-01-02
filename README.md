@@ -75,6 +75,8 @@ used for events until written permission arrives. Check: `node scripts/check-out
 
 `listings/listings.csv` feeds the business directory. Every row must be confirmed from the business's own website: its name, one street address and its phone number. Read the rules in `listings/README.md`, then run `node scripts/check-listings.js` before committing. If you remove a row, its listing comes off the site.
 
+`sweeps/sweepstakes.csv` feeds the Sweepstakes page. We only list free sweepstakes and link to the sponsor's own entry page; we never enter for anyone. Every fact comes from the sponsor's official rules, never from a sweepstakes listing site. Read `sweeps/README.md`, then run `node scripts/check-sweeps.js` before committing. Rows come off the site by themselves after their end date.
+
 ## Help directory (Need help? on the map)
 
 Permanent places that help people go under `help/<kind>/`, one CSV per state or region, e.g.
